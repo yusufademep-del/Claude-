@@ -5,11 +5,11 @@
  "music_lufs": -33,
  "sfx_gain": 0.45,
  "dof_blur": 6,
- "dur": 46.5,
- "topic": "DEZEMBER-EFFEKT",
- "date_long": "29.11.2026",
+ "dur": 44.7,
+ "topic": "WATCHLIST MONTAG",
+ "date_long": "30.11.2026",
  "filter": {
-  "t1": 4.7,
+  "t1": 3.0,
   "fade": 0.9,
   "blur": 3,
   "strength": 0.5,
@@ -21,27 +21,27 @@
  },
  "banner": {
   "t0": 0.05,
-  "t1": 2.1,
+  "t1": 3.0,
   "y": 250,
   "size": 96,
   "lines": [
    [
     [
-     "DER BESTE",
-     "black"
+     "3 AKTIEN",
+     "gold"
     ]
    ],
    [
     [
-     "BÖRSENMONAT?",
-     "gold"
+     "FÜR MONTAG",
+     "black"
     ]
    ]
   ]
  },
  "flashes": [
   [
-   44.45,
+   42.65,
    0.6,
    1.0
   ]
@@ -49,38 +49,38 @@
  "poses": [
   [
    0,
-   "q"
-  ],
-  [
-   2.16,
    "explain"
   ],
   [
-   10.43,
+   3.06,
    "explain"
   ],
   [
-   22.92,
-   "q"
+   16.07,
+   "explain"
   ],
   [
-   24.42,
+   21.15,
    "shock"
   ],
   [
-   25.6,
+   22.3,
    "explain"
   ],
   [
-   33.11,
+   27.06,
    "explain"
   ],
   [
-   39.17,
+   34.19,
    "explain"
   ],
   [
-   44.49,
+   39.71,
+   "explain"
+  ],
+  [
+   42.71,
    "base"
   ]
  ],
@@ -98,77 +98,68 @@
    "full"
   ],
   [
-   22.9,
+   39.71,
    "close"
   ],
   [
-   24.42,
-   "close"
-  ],
-  [
-   25.6,
-   560,
-   2700
-  ],
-  [
-   33.05,
+   41.6,
    "full"
   ],
   [
-   39.17,
-   "close"
-  ],
-  [
-   41.4,
-   "full"
-  ],
-  [
-   44.45,
+   42.65,
    "full"
   ]
  ],
  "headlines": [
   {
-   "t0": 2.16,
-   "t1": 4.65,
-   "text": "DIE STATISTIK\nSAGT: OFT JA!",
+   "t0": 3.06,
+   "t1": 5.7,
+   "text": "#1 MTU\nAERO ENGINES",
    "y": 360,
-   "color2": "green",
+   "color2": "gold",
    "size": 110
   },
   {
-   "t0": 22.92,
-   "t1": 24.38,
-   "text": "GESCHENKTES\nGELD?",
+   "t0": 16.07,
+   "t1": 17.8,
+   "text": "#2\nCOMMERZBANK",
+   "y": 360,
+   "color2": "gold",
+   "size": 120
+  },
+  {
+   "t0": 27.06,
+   "t1": 28.55,
+   "text": "#3\nMARVELL",
+   "y": 360,
+   "color2": "gold",
+   "size": 120
+  },
+  {
+   "t0": 35.34,
+   "t1": 39.6,
+   "text": "14:00 UHR\nINFLATION DE",
    "y": 360,
    "color2": "red",
    "size": 120
   },
   {
-   "t0": 39.72,
-   "t1": 41.38,
-   "text": "STATISTIK IST\nKEIN VERSPRECHEN",
+   "t0": 39.71,
+   "t1": 42.6,
+   "text": "WATCHLIST –\nKEINE KAUFEMPFEHLUNG",
    "y": 360,
    "color2": "red",
-   "size": 104
+   "size": 92
   },
   {
-   "t0": 41.46,
-   "t1": 44.4,
-   "text": "LANGFRISTIG\nDENKEN",
-   "y": 360,
-   "color2": "green",
-   "size": 120
-  },
-  {
-   "t0": 44.5,
-   "t1": 46.5,
+   "t0": 42.75,
+   "t1": 44.7,
    "text": "FOLG\nBÖRSENLEHRE",
    "y": 360
   },
   {
-   "t0": 45.2,
-   "t1": 46.5,
+   "t0": 43.4,
+   "t1": 44.7,
    "text": "KEINE ANLAGEBERATUNG",
    "y": 640,
    "size": 56,
@@ -177,224 +168,222 @@
  ],
  "counts": [
   {
-   "t0": 6.2,
-   "t1": 10.35,
+   "t0": 22.26,
+   "t1": 26.95,
    "from": 0,
-   "to": 76,
-   "dec": 0,
-   "sign": false,
-   "suffix": " %",
-   "color": "green",
-   "y": 430,
-   "size": 170,
-   "sub": "DER DEZEMBER IM PLUS · DAX SEIT 1988",
-   "sub_t": 6.7,
-   "dur": 1.0,
-   "stroke": 8
-  },
-  {
-   "t0": 27.97,
-   "t1": 29.55,
-   "from": 0,
-   "to": -9,
+   "to": -10,
    "dec": 0,
    "prefix": "ca. ",
    "suffix": " %",
    "color": "red",
    "y": 300,
    "size": 160,
-   "sub": "S&P 500 · DEZEMBER 2018",
-   "sub_t": 28.3,
-   "dur": 0.7,
+   "sub": "COMMERZBANK · LETZTE WOCHE",
+   "sub_t": 22.6,
+   "dur": 0.8,
    "stroke": 8
   }
  ],
  "cards": [
   {
-   "t0": 11.34,
-   "t1": 22.85,
+   "t0": 5.77,
+   "t1": 15.95,
    "y": 330,
-   "title": "Santa-Claus-Rally",
-   "tag": "S&P 500",
-   "sub": "seit 1950",
+   "title": "MTU Aero Engines",
+   "tag": "MO 10:30",
+   "sub": "Triebwerksbauer · DAX",
    "rows": [
     {
-     "t": 12.66,
-     "label": "Zeitraum",
-     "value": "letzte 5 + erste 2 Tage",
-     "size": 40
+     "t": 6.89,
+     "label": "Termin",
+     "value": "Kapitalmarkttag",
+     "size": 46
     },
     {
-     "t": 19.37,
-     "label": "Ø Plus",
-     "count": {
-      "from": 0,
-      "to": 1.3,
-      "dec": 1,
-      "prefix": "+ ",
-      "suffix": " %",
-      "dur": 0.7
-     },
+     "t": 9.39,
+     "label": "Thema",
+     "value": "neue Ziele",
+     "size": 50
+    },
+    {
+     "t": 11.17,
+     "label": "Story",
+     "value": "Triebwerks-Boom",
+     "size": 46,
      "color": "green"
     },
     {
-     "t": 21.15,
-     "label": "Jahre im Plus",
-     "count": {
-      "from": 0,
-      "to": 79,
-      "dec": 0,
-      "prefix": "",
-      "suffix": " %",
-      "dur": 0.7
-     },
-     "color": "green"
+     "t": 15.06,
+     "label": "Reaktion",
+     "value": "↑ oder ↓",
+     "size": 50,
+     "color": "red"
     }
    ],
-   "footer": "Quelle: LPL Research · Daten bis 2024"
-  }
- ],
- "toppills": [
+   "footer": "Quelle: dpa-AFX-Tagesvorschau 30.11."
+  },
   {
-   "t0": 29.63,
-   "t1": 33.0,
-   "text": "Ende 2024: Santa-Rally fiel aus",
-   "y": 300
+   "t0": 28.59,
+   "t1": 34.1,
+   "y": 330,
+   "title": "Marvell",
+   "tag": "DI ABENDS",
+   "sub": "KI-Chipdesigner · Nasdaq",
+   "rows": [
+    {
+     "t": 29.91,
+     "label": "Quartalszahlen",
+     "value": "Dienstag",
+     "size": 50
+    },
+    {
+     "t": 32.77,
+     "label": "Erste Zahlen seit",
+     "value": "Lumentum-Deal",
+     "size": 44
+    }
+   ],
+   "footer": "Konsens Umsatz ca. 3,15 Mrd. $ (laut Der Aktionär)"
   }
  ],
+ "toppills": [],
  "labels": [
   {
-   "t0": 31.37,
-   "t1": 33.0,
+   "t0": 17.84,
+   "t1": 22.2,
    "x": 140,
-   "y": 520,
+   "y": 420,
    "w": 800,
-   "h": 150,
-   "title": "S&P 500 über 1,5 % im Minus",
+   "h": 190,
+   "title": "UniCredit: letzte Genehmigung da",
+   "sub": "für die Übernahme der Commerzbank (26.11.)",
    "size": 44
   },
   {
-   "t0": 34.96,
-   "t1": 39.1,
+   "t0": 23.27,
+   "t1": 26.95,
    "x": 140,
-   "y": 300,
+   "y": 600,
    "w": 800,
-   "h": 190,
-   "title": "Fed-Entscheid: 9. Dezember",
-   "sub": "Zinserhöhung laut Markt fast sicher",
-   "size": 44
+   "h": 150,
+   "title": "Hoffnung auf mehr Geld schwindet",
+   "size": 40
   }
  ],
  "dimlines": [],
  "emojis": [
   {
-   "code": "1f384",
-   "t0": 0.2,
-   "t1": 4.65,
+   "code": "1f440",
+   "t0": 0.3,
+   "t1": 3.0,
    "x": 880,
    "y": 1000,
    "size": 140
   },
   {
-   "code": "1f385",
-   "t0": 11.4,
-   "t1": 22.85,
+   "code": "2708",
+   "t0": 3.9,
+   "t1": 15.95,
    "x": 880,
    "y": 1250,
    "size": 130
   },
   {
-   "code": "1f381",
-   "t0": 22.95,
-   "t1": 24.38,
-   "x": 860,
-   "y": 1050,
-   "size": 140
+   "code": "1f3e6",
+   "t0": 16.9,
+   "t1": 22.2,
+   "x": 880,
+   "y": 1150,
+   "size": 130
   },
   {
-   "code": "26a0",
-   "t0": 33.2,
-   "t1": 39.1,
+   "code": "1f4bb",
+   "t0": 27.86,
+   "t1": 34.1,
    "x": 880,
    "y": 1250,
-   "size": 120
+   "size": 130
+  },
+  {
+   "code": "1f4c8",
+   "t0": 35.4,
+   "t1": 39.6,
+   "x": 880,
+   "y": 1150,
+   "size": 130
   },
   {
    "code": "2b50",
-   "t0": 44.6,
-   "t1": 46.5,
+   "t0": 42.9,
+   "t1": 44.7,
    "x": 190,
    "y": 760,
    "size": 130
   },
   {
    "code": "1f447",
-   "t0": 45.0,
-   "t1": 46.5,
+   "t0": 43.3,
+   "t1": 44.7,
    "x": 890,
    "y": 760,
    "size": 130
   }
  ],
  "marks": [
-  1.25,
-  8.59,
-  24.42,
-  39.72
+  3.06,
+  16.07,
+  27.06,
+  40.83
  ],
  "accents": [
-  1.25,
-  4.1,
-  11.34,
-  24.42,
-  33.11,
-  39.17
+  3.06,
+  16.07,
+  27.06,
+  35.34,
+  39.71
  ],
  "segments": [
-  4.7,
-  10.4,
-  24.4,
-  33.05,
-  39.17,
-  41.4,
-  44.45
+  3.0,
+  16.0,
+  27.0,
+  34.15,
+  39.71,
+  42.65
  ],
- "cash": [
-  19.37
- ],
+ "cash": [],
  "boom": [
-  27.97
+  22.26
  ],
  "bell": [
-  11.34
+  3.06
  ],
  "capmap": {
-  "neunzehnhundertachtundachtzig,": "1988",
-  "neunzehnhundertachtundachtzig": "1988",
-  "neunzehnhundertfünfzig": "1950",
-  "zwanzigachtzehn": "2018",
-  "zwanzigvierundzwanzig": "2024",
-  "neunundsiebzig": "79 %",
-  "Santa-Claus-Rally": "SANTA-RALLY",
-  "S&P": "S&P 500",
-  "500": "S&P 500",
-  "Börsenmonat": "BÖRSENMONAT"
+  "MTU": "MTU",
+  "Kapitalmarkttag.": "KAPITALMARKTTAG",
+  "Triebwerks-Boom": "TRIEBWERKE",
+  "UniCredit": "UNICREDIT",
+  "KI-Chipdesigner": "KI-CHIPS",
+  "Dienstagabend": "DIENSTAG",
+  "Lumentum.": "LUMENTUM",
+  "Inflationsdaten": "INFLATION",
+  "Watchlist,": "WATCHLIST",
+  "Kaufempfehlung.": "KEINE EMPFEHLUNG"
  },
  "cover": {
-  "rubrik": "ERKLÄRT",
+  "rubrik": "BÖRSENNEWS",
   "lines": [
    [
-    "Dezember:",
-    "black"
+    "3 Aktien",
+    "accent"
    ],
    [
-    "bester Börsenmonat?",
-    "accent"
+    "für Montag",
+    "black"
    ]
   ],
-  "pose": "q",
+  "pose": "explain",
   "mouth": "closed",
-  "file": "cover_dezember_effekt",
+  "file": "cover_3_aktien_montag",
   "pen_w": 1150,
   "pen_dx": 20
  },

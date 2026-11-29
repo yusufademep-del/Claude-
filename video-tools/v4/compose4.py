@@ -19,7 +19,7 @@ ANTON = f"{PK}/expo-google-fonts-anton-0.2.3/package/Anton_400Regular.ttf"
 MONT = f"{PK}/expo-google-fonts-montserrat-0.2.3/package/Montserrat_900Black.ttf"
 MONT8 = f"{PK}/expo-google-fonts-montserrat-0.2.3/package/Montserrat_800ExtraBold.ttf"
 INTER = {w: f"{PK}/expo-google-fonts-inter-0.2.3/package/Inter_{w}.ttf" for w in ["400Regular", "500Medium", "600SemiBold", "700Bold", "800ExtraBold"]}
-COL = {"red": (214, 40, 40), "green": (22, 150, 70), "blue": (37, 99, 235), "yellow": (255, 210, 20), "black": (28, 28, 32),
+COL = {"red": (214, 40, 40), "gold": (238, 162, 18), "green": (22, 150, 70), "blue": (37, 99, 235), "yellow": (255, 210, 20), "black": (28, 28, 32),
        "grey": (120, 122, 132), "lgrey": (160, 162, 172), "white": (255, 255, 255), "dark": (36, 36, 40)}
 
 words = [w for w in json.load(open(f"{D}/words.json"))["words"] if w["type"] == "word" and w["text"] not in "–-"]
