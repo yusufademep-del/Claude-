@@ -45,6 +45,8 @@ Diese Regeln gelten für jedes Video, das für den Kanal „Börsenlehre“ erst
 ## Tools
 - **ElevenLabs nur für Audio**: Stimme, Wort-Timings, Soundeffekte, Musik. Keine Bilder/Videos damit.
 - Stimme: voice_id `nsFsExJHz4xV1sOX6Kdn` (Christian Plasa – Social Media), Modell `eleven_v4`, 1 Take.
+- **Tempo** (Wunsch 29.11.): Stimme zügig – `[excited, fast-paced]`-Tag und `atempo=1.15` (statt 1.06); Wort-Timings durch 1.15 teilen.
+- **Musik** (Wunsch 29.11.): spannende Instrumental-Musik (ElevenLabs Music, `music` in compose4.json), aber **leise** im Hintergrund (music_lufs −33, nie lauter als die Stimme).
 - Pinguin-Originale: `pinguin/mundbewegung/` (4 Posen × Mund zu/halb/offen). Frische Session: `bash video-tools/v4/setup.sh`.
 
 ## Inhalt
