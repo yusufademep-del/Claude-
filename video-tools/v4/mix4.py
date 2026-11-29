@@ -20,7 +20,9 @@ for t in CFG.get("cash", []):
 for t in CFG.get("bell", []):
     events.append(("bell", t, 0.45, 1.8))
 
-inputs = ["-i", video, "-i", f"{D}/voice.wav", "-i", f"{SP}/nv/music_long.wav"]
+MUSIC = CFG.get("music") or f"{SP}/nv/music_long.wav"
+if not os.path.isabs(MUSIC): MUSIC = f"{D}/{MUSIC}"
+inputs = ["-i", video, "-i", f"{D}/voice.wav", "-stream_loop", "-1", "-i", MUSIC]
 fc = [f"[2:a]loudnorm=I={CFG.get("music_lufs", -26)}:TP=-6,afade=t=in:d=0.4,afade=t=out:st={DUR - 1.2}:d=1.2,atrim=0:{DUR}[m]",
       f"[1:a]apad,atrim=0:{DUR},asplit=2[v][sc]",
       "[m][sc]sidechaincompress=threshold=0.04:ratio=6:attack=20:release=350[md]"]
