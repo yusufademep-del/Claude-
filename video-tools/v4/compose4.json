@@ -5,11 +5,11 @@
  "music_lufs": -33,
  "sfx_gain": 0.45,
  "dof_blur": 6,
- "dur": 49.3,
- "topic": "WOCHENAUSBLICK",
- "date_long": "30.11.–4.12.2026",
+ "dur": 46.5,
+ "topic": "DEZEMBER-EFFEKT",
+ "date_long": "29.11.2026",
  "filter": {
-  "t1": 4.85,
+  "t1": 4.7,
   "fade": 0.9,
   "blur": 3,
   "strength": 0.5,
@@ -20,83 +20,67 @@
   ]
  },
  "banner": {
-  "t0": 0.1,
-  "t1": 2.15,
+  "t0": 0.05,
+  "t1": 2.1,
   "y": 250,
   "size": 96,
   "lines": [
    [
     [
-     "NÄCHSTE",
+     "DER BESTE",
      "black"
-    ],
-    [
-     "WOCHE",
-     "gold"
     ]
    ],
    [
     [
-     "WORAUF ACHTEN?",
-     "black"
+     "BÖRSENMONAT?",
+     "gold"
     ]
    ]
   ]
  },
  "flashes": [
   [
-   47.0,
-   0.7,
+   44.45,
+   0.6,
    1.0
   ]
  ],
  "poses": [
   [
    0,
-   "explain"
-  ],
-  [
-   4.91,
-   "explain"
-  ],
-  [
-   15.17,
    "q"
   ],
   [
-   16.5,
+   2.16,
    "explain"
   ],
   [
-   18.42,
+   10.43,
    "explain"
   ],
   [
-   22.26,
+   22.92,
    "q"
   ],
   [
-   23.7,
+   24.42,
+   "shock"
+  ],
+  [
+   25.6,
    "explain"
   ],
   [
-   28.38,
+   33.11,
    "explain"
   ],
   [
-   33.58,
-   "q"
-  ],
-  [
-   35.0,
+   39.17,
    "explain"
   ],
   [
-   42.72,
-   "explain"
-  ],
-  [
-   47.02,
+   44.49,
    "base"
   ]
  ],
@@ -106,141 +90,192 @@
    "full"
   ],
   [
-   0.1,
+   0.05,
    "mid"
   ],
   [
-   1.3,
+   1.1,
    "full"
   ],
   [
-   29.45,
+   22.9,
+   "close"
+  ],
+  [
+   24.42,
+   "close"
+  ],
+  [
+   25.6,
    560,
    2700
   ],
   [
-   42.7,
-   "close"
-  ],
-  [
-   44.4,
+   33.05,
    "full"
   ],
   [
-   47.0,
+   39.17,
+   "close"
+  ],
+  [
+   41.4,
+   "full"
+  ],
+  [
+   44.45,
    "full"
   ]
  ],
  "headlines": [
   {
-   "t0": 2.19,
-   "t1": 4.85,
-   "text": "DARAUF MUSST DU\nACHTEN",
+   "t0": 2.16,
+   "t1": 4.65,
+   "text": "DIE STATISTIK\nSAGT: OFT JA!",
    "y": 360,
+   "color2": "green",
    "size": 110
   },
   {
-   "t0": 24.6,
-   "t1": 29.4,
-   "text": "FREITAG 14:30\nUS-ARBEITSMARKT",
+   "t0": 22.92,
+   "t1": 24.38,
+   "text": "GESCHENKTES\nGELD?",
+   "y": 360,
+   "color2": "red",
+   "size": 120
+  },
+  {
+   "t0": 39.72,
+   "t1": 41.38,
+   "text": "STATISTIK IST\nKEIN VERSPRECHEN",
    "y": 360,
    "color2": "red",
    "size": 104
   },
   {
-   "t0": 43.47,
-   "t1": 46.95,
-   "text": "TERMINE KENNEN –\nNICHT PANISCH REAGIEREN",
+   "t0": 41.46,
+   "t1": 44.4,
+   "text": "LANGFRISTIG\nDENKEN",
    "y": 360,
    "color2": "green",
-   "size": 86
+   "size": 120
   },
   {
-   "t0": 47.05,
-   "t1": 49.3,
+   "t0": 44.5,
+   "t1": 46.5,
    "text": "FOLG\nBÖRSENLEHRE",
    "y": 360
   },
   {
-   "t0": 47.8,
-   "t1": 49.3,
+   "t0": 45.2,
+   "t1": 46.5,
    "text": "KEINE ANLAGEBERATUNG",
    "y": 640,
    "size": 56,
    "color": "lgrey"
   }
  ],
- "counts": [],
+ "counts": [
+  {
+   "t0": 6.2,
+   "t1": 10.35,
+   "from": 0,
+   "to": 76,
+   "dec": 0,
+   "sign": false,
+   "suffix": " %",
+   "color": "green",
+   "y": 430,
+   "size": 170,
+   "sub": "DER DEZEMBER IM PLUS · DAX SEIT 1988",
+   "sub_t": 6.7,
+   "dur": 1.0,
+   "stroke": 8
+  },
+  {
+   "t0": 27.97,
+   "t1": 29.55,
+   "from": 0,
+   "to": -9,
+   "dec": 0,
+   "prefix": "ca. ",
+   "suffix": " %",
+   "color": "red",
+   "y": 300,
+   "size": 160,
+   "sub": "S&P 500 · DEZEMBER 2018",
+   "sub_t": 28.3,
+   "dur": 0.7,
+   "stroke": 8
+  }
+ ],
  "cards": [
   {
-   "t0": 4.95,
-   "t1": 15.1,
+   "t0": 11.34,
+   "t1": 22.85,
    "y": 330,
-   "title": "Dienstag & Mittwoch",
-   "tag": "1.–2.12.",
-   "sub": "Konjunktur und KI-Zahlen",
+   "title": "Santa-Claus-Rally",
+   "tag": "S&P 500",
+   "sub": "seit 1950",
    "rows": [
     {
-     "t": 5.96,
-     "label": "DI 16:00 · US-Industrie",
-     "value": "ISM",
-     "size": 54
+     "t": 12.66,
+     "label": "Zeitraum",
+     "value": "letzte 5 + erste 2 Tage",
+     "size": 40
     },
     {
-     "t": 9.58,
-     "label": "DI abends · KI-Chips",
-     "value": "Marvell",
-     "size": 50
+     "t": 19.37,
+     "label": "Ø Plus",
+     "count": {
+      "from": 0,
+      "to": 1.3,
+      "dec": 1,
+      "prefix": "+ ",
+      "suffix": " %",
+      "dur": 0.7
+     },
+     "color": "green"
     },
     {
-     "t": 13.43,
-     "label": "MI abends · Software",
-     "value": "Salesforce",
-     "size": 50
-    },
-    {
-     "t": 14.26,
-     "label": "MI abends · Daten-Cloud",
-     "value": "Snowflake",
-     "size": 50
+     "t": 21.15,
+     "label": "Jahre im Plus",
+     "count": {
+      "from": 0,
+      "to": 79,
+      "dec": 0,
+      "prefix": "",
+      "suffix": " %",
+      "dur": 0.7
+     },
+     "color": "green"
     }
    ],
-   "footer": "US-Zahlen nach Börsenschluss = abends/nachts MEZ"
+   "footer": "Quelle: LPL Research · Daten bis 2024"
   }
  ],
  "toppills": [
   {
-   "t0": 20.57,
-   "t1": 23.6,
-   "text": "DAX-Überprüfung · Donnerstag 22:05 Uhr",
+   "t0": 29.63,
+   "t1": 33.0,
+   "text": "Ende 2024: Santa-Rally fiel aus",
    "y": 300
   }
  ],
  "labels": [
   {
-   "t0": 15.17,
-   "t1": 18.35,
+   "t0": 31.37,
+   "t1": 33.0,
    "x": 140,
-   "y": 420,
+   "y": 520,
    "w": 800,
    "h": 150,
-   "title": "Verdient KI-Software echtes Geld?",
+   "title": "S&P 500 über 1,5 % im Minus",
    "size": 44
   },
   {
-   "t0": 29.51,
-   "t1": 33.45,
-   "x": 140,
-   "y": 300,
-   "w": 800,
-   "h": 190,
-   "title": "Neue US-Jobs (Erwartung)",
-   "sub": "Okt: 165.000 · Nov: ca. 90.000 (Konsens)",
-   "size": 44
-  },
-  {
-   "t0": 36.23,
-   "t1": 42.6,
+   "t0": 34.96,
+   "t1": 39.1,
    "x": 140,
    "y": 300,
    "w": 800,
@@ -253,120 +288,115 @@
  "dimlines": [],
  "emojis": [
   {
-   "code": "1f440",
-   "t0": 2.2,
-   "t1": 4.85,
+   "code": "1f384",
+   "t0": 0.2,
+   "t1": 4.65,
+   "x": 880,
+   "y": 1000,
+   "size": 140
+  },
+  {
+   "code": "1f385",
+   "t0": 11.4,
+   "t1": 22.85,
    "x": 880,
    "y": 1250,
    "size": 130
   },
   {
-   "code": "1f916",
-   "t0": 15.2,
-   "t1": 18.35,
-   "x": 880,
-   "y": 1150,
-   "size": 130
-  },
-  {
-   "code": "1f504",
-   "t0": 22.26,
-   "t1": 23.6,
-   "x": 880,
-   "y": 1000,
-   "size": 130
-  },
-  {
-   "code": "1f477",
-   "t0": 25.5,
-   "t1": 29.4,
-   "x": 880,
-   "y": 1150,
-   "size": 130
+   "code": "1f381",
+   "t0": 22.95,
+   "t1": 24.38,
+   "x": 860,
+   "y": 1050,
+   "size": 140
   },
   {
    "code": "26a0",
-   "t0": 39.98,
-   "t1": 42.6,
+   "t0": 33.2,
+   "t1": 39.1,
    "x": 880,
    "y": 1250,
    "size": 120
   },
   {
    "code": "2b50",
-   "t0": 47.2,
-   "t1": 49.3,
+   "t0": 44.6,
+   "t1": 46.5,
    "x": 190,
    "y": 760,
    "size": 130
   },
   {
    "code": "1f447",
-   "t0": 47.6,
-   "t1": 49.3,
+   "t0": 45.0,
+   "t1": 46.5,
    "x": 890,
    "y": 760,
    "size": 130
   }
  ],
  "marks": [
-  2.19,
-  23.7,
-  37.9,
-  44.75
+  1.25,
+  8.59,
+  24.42,
+  39.72
  ],
  "accents": [
-  2.19,
-  18.42,
-  24.6,
-  37.9
+  1.25,
+  4.1,
+  11.34,
+  24.42,
+  33.11,
+  39.17
  ],
  "segments": [
-  4.85,
-  18.35,
-  23.65,
-  33.5,
-  42.7,
-  47.0
+  4.7,
+  10.4,
+  24.4,
+  33.05,
+  39.17,
+  41.4,
+  44.45
  ],
- "cash": [],
+ "cash": [
+  19.37
+ ],
  "boom": [
-  37.9
+  27.97
  ],
  "bell": [
-  27.02
+  11.34
  ],
  "capmap": {
-  "ISM-Index": "ISM",
-  "US-Industrie": "INDUSTRIE",
-  "KI-Chipdesigner.": "KI-CHIPS",
-  "KI-Chipdesigner": "KI-CHIPS",
-  "Mittwochabend": "MITTWOCH",
-  "DAX-Zusammensetzung": "DAX",
-  "US-Arbeitsmarktbericht": "JOBS",
-  "neunzigtausend": "90.000",
-  "hundertfünfundsechzigtausend": "165.000",
-  "KI-Software": "KI-SOFTWARE",
-  "Snowflake": "SNOWFLAKE",
-  "Salesforce": "SALESFORCE",
-  "Marvell": "MARVELL"
+  "neunzehnhundertachtundachtzig,": "1988",
+  "neunzehnhundertachtundachtzig": "1988",
+  "neunzehnhundertfünfzig": "1950",
+  "zwanzigachtzehn": "2018",
+  "zwanzigvierundzwanzig": "2024",
+  "neunundsiebzig": "79 %",
+  "Santa-Claus-Rally": "SANTA-RALLY",
+  "S&P": "S&P 500",
+  "500": "S&P 500",
+  "Börsenmonat": "BÖRSENMONAT"
  },
  "cover": {
-  "rubrik": "BÖRSENNEWS",
+  "rubrik": "ERKLÄRT",
   "lines": [
    [
-    "Nächste Woche:",
+    "Dezember:",
     "black"
    ],
    [
-    "darauf achten!",
+    "bester Börsenmonat?",
     "accent"
    ]
   ],
-  "pose": "explain",
+  "pose": "q",
   "mouth": "closed",
-  "file": "cover_wochenausblick_kw49",
+  "file": "cover_dezember_effekt",
   "pen_w": 1150,
   "pen_dx": 20
- }
+ },
+ "music": "music_dez.mp3"
 }

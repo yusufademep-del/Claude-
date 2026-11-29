@@ -1,0 +1,402 @@
+{
+ "fps": 60,
+ "channel": "börsenlehre",
+ "shot_dur": 0.6,
+ "music_lufs": -33,
+ "sfx_gain": 0.45,
+ "dof_blur": 6,
+ "dur": 46.5,
+ "topic": "DEZEMBER-EFFEKT",
+ "date_long": "29.11.2026",
+ "filter": {
+  "t1": 4.7,
+  "fade": 0.9,
+  "blur": 3,
+  "strength": 0.5,
+  "tint": [
+   246,
+   206,
+   222
+  ]
+ },
+ "banner": {
+  "t0": 0.05,
+  "t1": 2.1,
+  "y": 250,
+  "size": 96,
+  "lines": [
+   [
+    [
+     "DER BESTE",
+     "black"
+    ]
+   ],
+   [
+    [
+     "BÖRSENMONAT?",
+     "gold"
+    ]
+   ]
+  ]
+ },
+ "flashes": [
+  [
+   44.45,
+   0.6,
+   1.0
+  ]
+ ],
+ "poses": [
+  [
+   0,
+   "q"
+  ],
+  [
+   2.16,
+   "explain"
+  ],
+  [
+   10.43,
+   "explain"
+  ],
+  [
+   22.92,
+   "q"
+  ],
+  [
+   24.42,
+   "shock"
+  ],
+  [
+   25.6,
+   "explain"
+  ],
+  [
+   33.11,
+   "explain"
+  ],
+  [
+   39.17,
+   "explain"
+  ],
+  [
+   44.49,
+   "base"
+  ]
+ ],
+ "shots": [
+  [
+   0,
+   "full"
+  ],
+  [
+   0.05,
+   "mid"
+  ],
+  [
+   1.1,
+   "full"
+  ],
+  [
+   22.9,
+   "close"
+  ],
+  [
+   24.42,
+   "close"
+  ],
+  [
+   25.6,
+   560,
+   2700
+  ],
+  [
+   33.05,
+   "full"
+  ],
+  [
+   39.17,
+   "close"
+  ],
+  [
+   41.4,
+   "full"
+  ],
+  [
+   44.45,
+   "full"
+  ]
+ ],
+ "headlines": [
+  {
+   "t0": 2.16,
+   "t1": 4.65,
+   "text": "DIE STATISTIK\nSAGT: OFT JA!",
+   "y": 360,
+   "color2": "green",
+   "size": 110
+  },
+  {
+   "t0": 22.92,
+   "t1": 24.38,
+   "text": "GESCHENKTES\nGELD?",
+   "y": 360,
+   "color2": "red",
+   "size": 120
+  },
+  {
+   "t0": 39.72,
+   "t1": 41.38,
+   "text": "STATISTIK IST\nKEIN VERSPRECHEN",
+   "y": 360,
+   "color2": "red",
+   "size": 104
+  },
+  {
+   "t0": 41.46,
+   "t1": 44.4,
+   "text": "LANGFRISTIG\nDENKEN",
+   "y": 360,
+   "color2": "green",
+   "size": 120
+  },
+  {
+   "t0": 44.5,
+   "t1": 46.5,
+   "text": "FOLG\nBÖRSENLEHRE",
+   "y": 360
+  },
+  {
+   "t0": 45.2,
+   "t1": 46.5,
+   "text": "KEINE ANLAGEBERATUNG",
+   "y": 640,
+   "size": 56,
+   "color": "lgrey"
+  }
+ ],
+ "counts": [
+  {
+   "t0": 6.2,
+   "t1": 10.35,
+   "from": 0,
+   "to": 76,
+   "dec": 0,
+   "sign": false,
+   "suffix": " %",
+   "color": "green",
+   "y": 430,
+   "size": 170,
+   "sub": "DER DEZEMBER IM PLUS · DAX SEIT 1988",
+   "sub_t": 6.7,
+   "dur": 1.0,
+   "stroke": 8
+  },
+  {
+   "t0": 27.97,
+   "t1": 29.55,
+   "from": 0,
+   "to": -9,
+   "dec": 0,
+   "prefix": "ca. ",
+   "suffix": " %",
+   "color": "red",
+   "y": 300,
+   "size": 160,
+   "sub": "S&P 500 · DEZEMBER 2018",
+   "sub_t": 28.3,
+   "dur": 0.7,
+   "stroke": 8
+  }
+ ],
+ "cards": [
+  {
+   "t0": 11.34,
+   "t1": 22.85,
+   "y": 330,
+   "title": "Santa-Claus-Rally",
+   "tag": "S&P 500",
+   "sub": "seit 1950",
+   "rows": [
+    {
+     "t": 12.66,
+     "label": "Zeitraum",
+     "value": "letzte 5 + erste 2 Tage",
+     "size": 40
+    },
+    {
+     "t": 19.37,
+     "label": "Ø Plus",
+     "count": {
+      "from": 0,
+      "to": 1.3,
+      "dec": 1,
+      "prefix": "+ ",
+      "suffix": " %",
+      "dur": 0.7
+     },
+     "color": "green"
+    },
+    {
+     "t": 21.15,
+     "label": "Jahre im Plus",
+     "count": {
+      "from": 0,
+      "to": 79,
+      "dec": 0,
+      "prefix": "",
+      "suffix": " %",
+      "dur": 0.7
+     },
+     "color": "green"
+    }
+   ],
+   "footer": "Quelle: LPL Research · Daten bis 2024"
+  }
+ ],
+ "toppills": [
+  {
+   "t0": 29.63,
+   "t1": 33.0,
+   "text": "Ende 2024: Santa-Rally fiel aus",
+   "y": 300
+  }
+ ],
+ "labels": [
+  {
+   "t0": 31.37,
+   "t1": 33.0,
+   "x": 140,
+   "y": 520,
+   "w": 800,
+   "h": 150,
+   "title": "S&P 500 über 1,5 % im Minus",
+   "size": 44
+  },
+  {
+   "t0": 34.96,
+   "t1": 39.1,
+   "x": 140,
+   "y": 300,
+   "w": 800,
+   "h": 190,
+   "title": "Fed-Entscheid: 9. Dezember",
+   "sub": "Zinserhöhung laut Markt fast sicher",
+   "size": 44
+  }
+ ],
+ "dimlines": [],
+ "emojis": [
+  {
+   "code": "1f384",
+   "t0": 0.2,
+   "t1": 4.65,
+   "x": 880,
+   "y": 1000,
+   "size": 140
+  },
+  {
+   "code": "1f385",
+   "t0": 11.4,
+   "t1": 22.85,
+   "x": 880,
+   "y": 1250,
+   "size": 130
+  },
+  {
+   "code": "1f381",
+   "t0": 22.95,
+   "t1": 24.38,
+   "x": 860,
+   "y": 1050,
+   "size": 140
+  },
+  {
+   "code": "26a0",
+   "t0": 33.2,
+   "t1": 39.1,
+   "x": 880,
+   "y": 1250,
+   "size": 120
+  },
+  {
+   "code": "2b50",
+   "t0": 44.6,
+   "t1": 46.5,
+   "x": 190,
+   "y": 760,
+   "size": 130
+  },
+  {
+   "code": "1f447",
+   "t0": 45.0,
+   "t1": 46.5,
+   "x": 890,
+   "y": 760,
+   "size": 130
+  }
+ ],
+ "marks": [
+  1.25,
+  8.59,
+  24.42,
+  39.72
+ ],
+ "accents": [
+  1.25,
+  4.1,
+  11.34,
+  24.42,
+  33.11,
+  39.17
+ ],
+ "segments": [
+  4.7,
+  10.4,
+  24.4,
+  33.05,
+  39.17,
+  41.4,
+  44.45
+ ],
+ "cash": [
+  19.37
+ ],
+ "boom": [
+  27.97
+ ],
+ "bell": [
+  11.34
+ ],
+ "capmap": {
+  "neunzehnhundertachtundachtzig,": "1988",
+  "neunzehnhundertachtundachtzig": "1988",
+  "neunzehnhundertfünfzig": "1950",
+  "zwanzigachtzehn": "2018",
+  "zwanzigvierundzwanzig": "2024",
+  "neunundsiebzig": "79 %",
+  "Santa-Claus-Rally": "SANTA-RALLY",
+  "S&P": "S&P 500",
+  "500": "S&P 500",
+  "Börsenmonat": "BÖRSENMONAT"
+ },
+ "cover": {
+  "rubrik": "ERKLÄRT",
+  "lines": [
+   [
+    "Dezember:",
+    "black"
+   ],
+   [
+    "bester Börsenmonat?",
+    "accent"
+   ]
+  ],
+  "pose": "q",
+  "mouth": "closed",
+  "file": "cover_dezember_effekt",
+  "pen_w": 1150,
+  "pen_dx": 20
+ },
+ "music": "music_dez.mp3"
+}
