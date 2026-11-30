@@ -1,0 +1,474 @@
+{
+ "fps": 60,
+ "channel": "börsenlehre",
+ "shot_dur": 0.6,
+ "music_lufs": -33,
+ "sfx_gain": 0.45,
+ "dof_blur": 6,
+ "dur": 48.2,
+ "topic": "ALLES GRÜN?",
+ "date_long": "30.11.2026",
+ "filter": {
+  "t1": 2.45,
+  "fade": 0.9,
+  "blur": 3,
+  "strength": 0.5,
+  "tint": [
+   246,
+   206,
+   222
+  ]
+ },
+ "banner": {
+  "t0": 0.05,
+  "t1": 1.35,
+  "y": 250,
+  "size": 96,
+  "lines": [
+   [
+    [
+     "HEUTE ALLES",
+     "black"
+    ]
+   ],
+   [
+    [
+     "GRÜN?",
+     "green"
+    ]
+   ]
+  ]
+ },
+ "flashes": [
+  [
+   46.1,
+   0.6,
+   1.0
+  ]
+ ],
+ "poses": [
+  [
+   0,
+   "explain"
+  ],
+  [
+   1.39,
+   "q"
+  ],
+  [
+   2.5,
+   "explain"
+  ],
+  [
+   10.5,
+   "explain"
+  ],
+  [
+   16.73,
+   "explain"
+  ],
+  [
+   25.52,
+   "shock"
+  ],
+  [
+   26.6,
+   "explain"
+  ],
+  [
+   37.7,
+   "shock"
+  ],
+  [
+   38.8,
+   "explain"
+  ],
+  [
+   41.01,
+   "explain"
+  ],
+  [
+   46.16,
+   "base"
+  ]
+ ],
+ "shots": [
+  [
+   0,
+   "full"
+  ],
+  [
+   0.05,
+   "mid"
+  ],
+  [
+   1.39,
+   "close"
+  ],
+  [
+   2.45,
+   "full"
+  ],
+  [
+   25.5,
+   560,
+   2700
+  ],
+  [
+   37.65,
+   "full"
+  ],
+  [
+   41.01,
+   "close"
+  ],
+  [
+   43.95,
+   "full"
+  ],
+  [
+   46.1,
+   "full"
+  ]
+ ],
+ "headlines": [
+  {
+   "t0": 1.39,
+   "t1": 2.45,
+   "text": "NICHT GANZ!",
+   "y": 360,
+   "color": "red",
+   "size": 140
+  },
+  {
+   "t0": 41.57,
+   "t1": 43.95,
+   "text": "NICHT JEDES GRÜN\nGILT ÜBERALL",
+   "y": 360,
+   "color2": "red",
+   "size": 104
+  },
+  {
+   "t0": 44.0,
+   "t1": 46.05,
+   "text": "SCHAU GENAU HIN:\nWELCHER INDEX?",
+   "y": 360,
+   "color2": "green",
+   "size": 100
+  },
+  {
+   "t0": 46.2,
+   "t1": 48.2,
+   "text": "FOLG\nBÖRSENLEHRE",
+   "y": 360
+  },
+  {
+   "t0": 46.9,
+   "t1": 48.2,
+   "text": "KEINE ANLAGEBERATUNG",
+   "y": 640,
+   "size": 56,
+   "color": "lgrey"
+  }
+ ],
+ "counts": [
+  {
+   "t0": 3.97,
+   "t1": 5.95,
+   "from": 0,
+   "to": 1,
+   "dec": 0,
+   "prefix": "ca. + ",
+   "sign": false,
+   "suffix": " %",
+   "color": "green",
+   "y": 430,
+   "size": 160,
+   "sub": "NASDAQ · ZWISCHENSTAND 30.11.",
+   "sub_t": 4.3,
+   "dur": 0.6,
+   "stroke": 8
+  },
+  {
+   "t0": 5.98,
+   "t1": 7.95,
+   "from": 0,
+   "to": 0.5,
+   "dec": 1,
+   "prefix": "ca. + ",
+   "sign": false,
+   "suffix": " %",
+   "color": "green",
+   "y": 430,
+   "size": 160,
+   "sub": "S&P 500 · ZWISCHENSTAND 30.11.",
+   "sub_t": 6.3,
+   "dur": 0.6,
+   "stroke": 8
+  },
+  {
+   "t0": 13.22,
+   "t1": 16.65,
+   "from": 0,
+   "to": 20,
+   "dec": 0,
+   "prefix": "ca. + ",
+   "sign": false,
+   "suffix": " %",
+   "color": "green",
+   "y": 300,
+   "size": 160,
+   "sub": "NVIDIA · LETZTE WOCHE",
+   "sub_t": 13.6,
+   "dur": 0.7,
+   "stroke": 8
+  },
+  {
+   "t0": 28.15,
+   "t1": 30.0,
+   "from": 0,
+   "to": -0.27,
+   "dec": 2,
+   "suffix": " %",
+   "color": "red",
+   "y": 300,
+   "size": 160,
+   "sub": "DAX · SCHLUSS 30.11. · 25.374 PKT.",
+   "sub_t": 28.5,
+   "dur": 0.6,
+   "stroke": 8
+  },
+  {
+   "t0": 37.7,
+   "t1": 40.95,
+   "from": 0,
+   "to": -5.1,
+   "dec": 1,
+   "suffix": " %",
+   "color": "red",
+   "y": 300,
+   "size": 160,
+   "sub": "MTU · NACH DEM KAPITALMARKTTAG",
+   "sub_t": 38.0,
+   "dur": 0.7,
+   "stroke": 8
+  }
+ ],
+ "cards": [
+  {
+   "t0": 17.53,
+   "t1": 25.45,
+   "y": 330,
+   "title": "Speicher-Boom",
+   "tag": "USA HEUTE",
+   "sub": "KI braucht Datenspeicher",
+   "rows": [
+    {
+     "t": 19.03,
+     "label": "Seagate",
+     "value": "ca. + 10 %",
+     "size": 54,
+     "color": "green"
+    },
+    {
+     "t": 19.62,
+     "label": "Western Digital",
+     "value": "ca. + 10 %",
+     "size": 54,
+     "color": "green"
+    },
+    {
+     "t": 22.52,
+     "label": "Treiber",
+     "value": "KI-Rechenzentren",
+     "size": 44
+    }
+   ],
+   "footer": "zeitweise im US-Handel · Zwischenstand"
+  },
+  {
+   "t0": 30.09,
+   "t1": 37.6,
+   "y": 330,
+   "title": "Warum der DAX schwächelt",
+   "tag": "30.11.",
+   "sub": "Konjunkturdaten",
+   "rows": [
+    {
+     "t": 30.09,
+     "label": "Importpreise",
+     "value": "höher als erwartet",
+     "size": 42,
+     "color": "red"
+    },
+    {
+     "t": 31.23,
+     "label": "Einzelhandel",
+     "value": "schwach",
+     "size": 50,
+     "color": "red"
+    },
+    {
+     "t": 33.74,
+     "label": "Risiko",
+     "value": "Stagflation",
+     "size": 50,
+     "color": "red"
+    }
+   ],
+   "footer": "Einschätzung: CMC Markets (via dpa-AFX)"
+  }
+ ],
+ "toppills": [
+  {
+   "t0": 8.0,
+   "t1": 10.4,
+   "text": "Die KI-Erholung geht weiter",
+   "y": 300
+  }
+ ],
+ "labels": [
+  {
+   "t0": 14.78,
+   "t1": 16.65,
+   "x": 140,
+   "y": 520,
+   "w": 800,
+   "h": 150,
+   "title": "Beste Woche seit 2023",
+   "size": 44
+  },
+  {
+   "t0": 35.48,
+   "t1": 37.6,
+   "x": 140,
+   "y": 1150,
+   "w": 800,
+   "h": 170,
+   "title": "Stagflation =",
+   "sub": "wenig Wachstum + steigende Preise",
+   "size": 44
+  }
+ ],
+ "dimlines": [],
+ "emojis": [
+  {
+   "code": "1f4c8",
+   "t0": 2.5,
+   "t1": 10.4,
+   "x": 880,
+   "y": 1050,
+   "size": 140
+  },
+  {
+   "code": "1f680",
+   "t0": 13.3,
+   "t1": 16.65,
+   "x": 880,
+   "y": 1200,
+   "size": 130
+  },
+  {
+   "code": "1f4be",
+   "t0": 17.6,
+   "t1": 25.45,
+   "x": 880,
+   "y": 1250,
+   "size": 130
+  },
+  {
+   "code": "1f4c9",
+   "t0": 25.6,
+   "t1": 30.0,
+   "x": 880,
+   "y": 1250,
+   "size": 130
+  },
+  {
+   "code": "2708",
+   "t0": 37.8,
+   "t1": 40.95,
+   "x": 880,
+   "y": 1250,
+   "size": 130
+  },
+  {
+   "code": "2b50",
+   "t0": 46.3,
+   "t1": 48.2,
+   "x": 190,
+   "y": 760,
+   "size": 130
+  },
+  {
+   "code": "1f447",
+   "t0": 46.7,
+   "t1": 48.2,
+   "x": 890,
+   "y": 760,
+   "size": 130
+  }
+ ],
+ "marks": [
+  1.39,
+  13.22,
+  25.77,
+  41.57
+ ],
+ "accents": [
+  1.39,
+  10.5,
+  16.73,
+  25.52,
+  37.7,
+  41.01
+ ],
+ "segments": [
+  2.45,
+  10.45,
+  16.7,
+  25.5,
+  37.65,
+  41.01,
+  46.1
+ ],
+ "cash": [
+  19.03
+ ],
+ "boom": [
+  28.15
+ ],
+ "bell": [],
+ "capmap": {
+  "S&P": "S&P 500",
+  "500": "S&P 500",
+  "KI-Erholung": "KI-ERHOLUNG",
+  "zwanzigdreiundzwanzig.": "2023",
+  "Speicher-Hersteller": "SPEICHER",
+  "KI-Rechenzentren": "RECHENZENTREN",
+  "Datenspeicher.": "SPEICHER",
+  "Einzelhandelsumsätze.": "EINZELHANDEL",
+  "Stagflations-Risiko": "STAGFLATION",
+  "Kapitalmarkttag": "KAPITALMARKTTAG",
+  "Importpreise": "IMPORTPREISE"
+ },
+ "cover": {
+  "rubrik": "BÖRSENNEWS",
+  "lines": [
+   [
+    "Heute alles grün?",
+    "black"
+   ],
+   [
+    "Nicht ganz!",
+    "accent"
+   ]
+  ],
+  "pose": "q",
+  "mouth": "closed",
+  "file": "cover_alles_gruen_30nov",
+  "pen_w": 1150,
+  "pen_dx": 20
+ },
+ "music": "music_dez.mp3"
+}
