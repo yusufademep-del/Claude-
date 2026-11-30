@@ -5,11 +5,11 @@
  "music_lufs": -33,
  "sfx_gain": 0.45,
  "dof_blur": 6,
- "dur": 44.7,
- "topic": "WATCHLIST MONTAG",
+ "dur": 49.9,
+ "topic": "FIT GROUP",
  "date_long": "30.11.2026",
  "filter": {
-  "t1": 3.0,
+  "t1": 3.7,
   "fade": 0.9,
   "blur": 3,
   "strength": 0.5,
@@ -21,27 +21,27 @@
  },
  "banner": {
   "t0": 0.05,
-  "t1": 3.0,
+  "t1": 1.9,
   "y": 250,
   "size": 96,
   "lines": [
    [
     [
-     "3 AKTIEN",
-     "gold"
+     "DIESE AKTIE",
+     "black"
     ]
    ],
    [
     [
-     "FÜR MONTAG",
-     "black"
+     "+680 %?",
+     "gold"
     ]
    ]
   ]
  },
  "flashes": [
   [
-   42.65,
+   47.8,
    0.6,
    1.0
   ]
@@ -49,38 +49,46 @@
  "poses": [
   [
    0,
-   "explain"
-  ],
-  [
-   3.06,
-   "explain"
-  ],
-  [
-   16.07,
-   "explain"
-  ],
-  [
-   21.15,
    "shock"
   ],
   [
-   22.3,
+   1.95,
    "explain"
   ],
   [
-   27.06,
+   3.76,
    "explain"
   ],
   [
-   34.19,
+   10.99,
    "explain"
   ],
   [
-   39.71,
+   19.65,
+   "q"
+  ],
+  [
+   20.94,
    "explain"
   ],
   [
-   42.71,
+   30.92,
+   "explain"
+  ],
+  [
+   36.38,
+   "shock"
+  ],
+  [
+   37.5,
+   "explain"
+  ],
+  [
+   41.46,
+   "explain"
+  ],
+  [
+   47.83,
    "base"
   ]
  ],
@@ -94,72 +102,73 @@
    "mid"
   ],
   [
-   1.1,
+   1.0,
    "full"
   ],
   [
-   39.71,
+   12.2,
+   560,
+   2700
+  ],
+  [
+   19.65,
    "close"
   ],
   [
-   41.6,
+   20.9,
+   560,
+   2700
+  ],
+  [
+   30.88,
    "full"
   ],
   [
-   42.65,
+   41.46,
+   "close"
+  ],
+  [
+   45.3,
+   "full"
+  ],
+  [
+   47.8,
    "full"
   ]
  ],
  "headlines": [
   {
-   "t0": 3.06,
-   "t1": 5.7,
-   "text": "#1 MTU\nAERO ENGINES",
+   "t0": 19.65,
+   "t1": 20.85,
+   "text": "RAKETE?",
    "y": 360,
-   "color2": "gold",
-   "size": 110
+   "size": 140
   },
   {
-   "t0": 16.07,
-   "t1": 17.8,
-   "text": "#2\nCOMMERZBANK",
-   "y": 360,
-   "color2": "gold",
-   "size": 120
-  },
-  {
-   "t0": 27.06,
-   "t1": 28.55,
-   "text": "#3\nMARVELL",
-   "y": 360,
-   "color2": "gold",
-   "size": 120
-  },
-  {
-   "t0": 35.34,
-   "t1": 39.6,
-   "text": "14:00 UHR\nINFLATION DE",
+   "t0": 42.09,
+   "t1": 45.3,
+   "text": "SPANNEND – ABER\nEXTREM RISKANT",
    "y": 360,
    "color2": "red",
-   "size": 120
+   "size": 104
   },
   {
-   "t0": 39.71,
-   "t1": 42.6,
-   "text": "WATCHLIST –\nKEINE KAUFEMPFEHLUNG",
+   "t0": 45.36,
+   "t1": 47.75,
+   "text": "NUR GELD, DAS DU\nVERLIEREN KANNST",
    "y": 360,
    "color2": "red",
-   "size": 92
+   "size": 96
   },
   {
-   "t0": 42.75,
-   "t1": 44.7,
+   "t0": 47.85,
+   "t1": 49.9,
    "text": "FOLG\nBÖRSENLEHRE",
    "y": 360
   },
   {
-   "t0": 43.4,
-   "t1": 44.7,
+   "t0": 48.6,
+   "t1": 49.9,
    "text": "KEINE ANLAGEBERATUNG",
    "y": 640,
    "size": 56,
@@ -168,222 +177,255 @@
  ],
  "counts": [
   {
-   "t0": 22.26,
-   "t1": 26.95,
+   "t0": 1.95,
+   "t1": 3.7,
    "from": 0,
-   "to": -10,
+   "to": 680,
    "dec": 0,
-   "prefix": "ca. ",
+   "prefix": "+ ",
+   "sign": false,
    "suffix": " %",
-   "color": "red",
-   "y": 300,
-   "size": 160,
-   "sub": "COMMERZBANK · LETZTE WOCHE",
-   "sub_t": 22.6,
-   "dur": 0.8,
+   "color": "green",
+   "y": 430,
+   "size": 170,
+   "sub": "SEIT BÖRSENGANG · STAND 28.11.",
+   "sub_t": 2.3,
+   "dur": 0.9,
    "stroke": 8
   }
  ],
  "cards": [
   {
-   "t0": 5.77,
-   "t1": 15.95,
+   "t0": 3.76,
+   "t1": 10.9,
    "y": 330,
-   "title": "MTU Aero Engines",
-   "tag": "MO 10:30",
-   "sub": "Triebwerksbauer · DAX",
+   "title": "FIT GROUP AG",
+   "tag": "WIEN · FTG",
+   "sub": "Fitness- und Recovery-Produkte",
    "rows": [
     {
-     "t": 6.89,
-     "label": "Termin",
-     "value": "Kapitalmarkttag",
+     "t": 4.63,
+     "label": "Sitz",
+     "value": "Schüttorf (NDS)",
      "size": 46
     },
     {
-     "t": 9.39,
-     "label": "Thema",
-     "value": "neue Ziele",
-     "size": 50
+     "t": 8.07,
+     "label": "FGN",
+     "value": "Nahrungsergänzung",
+     "size": 42
     },
     {
-     "t": 11.17,
-     "label": "Story",
-     "value": "Triebwerks-Boom",
+     "t": 10.16,
+     "label": "FITGUN",
+     "value": "Recovery",
+     "size": 46
+    }
+   ],
+   "footer": "Börsengang 18.06.2026 · Wiener Börse"
+  },
+  {
+   "t0": 21.39,
+   "t1": 30.85,
+   "y": 330,
+   "title": "Die Zahlen",
+   "tag": "2026",
+   "sub": "Bewertung vs. Geschäft",
+   "rows": [
+    {
+     "t": 23.76,
+     "label": "Umsatz (Prognose)",
+     "value": "ca. 3,6 Mio. €",
      "size": 46,
      "color": "green"
     },
     {
-     "t": 15.06,
-     "label": "Reaktion",
-     "value": "↑ oder ↓",
+     "t": 26.16,
+     "label": "Börsenwert",
+     "value": "> 100 Mio. €",
+     "size": 50,
+     "color": "red"
+    },
+    {
+     "t": 29.84,
+     "label": "Verhältnis",
+     "value": "> 30 × Umsatz",
      "size": 50,
      "color": "red"
     }
    ],
-   "footer": "Quelle: dpa-AFX-Tagesvorschau 30.11."
+   "footer": "Prognose laut Unternehmen · Börsenwert geschätzt, Stand 28.11."
   },
   {
-   "t0": 28.59,
-   "t1": 34.1,
+   "t0": 31.0,
+   "t1": 41.4,
    "y": 330,
-   "title": "Marvell",
-   "tag": "DI ABENDS",
-   "sub": "KI-Chipdesigner · Nasdaq",
+   "title": "Die Risiken",
+   "tag": "ACHTUNG",
+   "sub": "Was du wissen musst",
    "rows": [
     {
-     "t": 29.91,
-     "label": "Quartalszahlen",
-     "value": "Dienstag",
-     "size": 50
+     "t": 32.14,
+     "label": "Handel",
+     "value": "sehr wenig",
+     "size": 50,
+     "color": "red"
     },
     {
-     "t": 32.77,
-     "label": "Erste Zahlen seit",
-     "value": "Lumentum-Deal",
-     "size": 44
+     "t": 37.01,
+     "label": "Gründer",
+     "value": "verkauften (Sept.)",
+     "size": 42,
+     "color": "red"
+    },
+    {
+     "t": 40.42,
+     "label": "Kapitalerhöhung",
+     "value": "Nov. 2026",
+     "size": 48,
+     "color": "red"
     }
    ],
-   "footer": "Konsens Umsatz ca. 3,15 Mrd. $ (laut Der Aktionär)"
+   "footer": "laut EQS-Pflichtmitteilungen"
   }
  ],
  "toppills": [],
  "labels": [
   {
-   "t0": 17.84,
-   "t1": 22.2,
+   "t0": 12.83,
+   "t1": 16.0,
    "x": 140,
-   "y": 420,
+   "y": 300,
    "w": 800,
-   "h": 190,
-   "title": "UniCredit: letzte Genehmigung da",
-   "sub": "für die Übernahme der Commerzbank (26.11.)",
+   "h": 150,
+   "title": "Ausgabepreis Juni: 10,55 €",
    "size": 44
   },
   {
-   "t0": 23.27,
-   "t1": 26.95,
+   "t0": 16.1,
+   "t1": 19.6,
    "x": 140,
-   "y": 600,
+   "y": 300,
    "w": 800,
-   "h": 150,
-   "title": "Hoffnung auf mehr Geld schwindet",
-   "size": 40
+   "h": 190,
+   "title": "28.11.: ca. 82 €",
+   "sub": "Hoch am 16.11.: 99,40 €",
+   "size": 44
   }
  ],
  "dimlines": [],
  "emojis": [
   {
-   "code": "1f440",
-   "t0": 0.3,
-   "t1": 3.0,
+   "code": "1f4b6",
+   "t0": 0.2,
+   "t1": 3.7,
    "x": 880,
    "y": 1000,
    "size": 140
   },
   {
-   "code": "2708",
-   "t0": 3.9,
-   "t1": 15.95,
+   "code": "1f4aa",
+   "t0": 6.0,
+   "t1": 10.9,
    "x": 880,
    "y": 1250,
    "size": 130
   },
   {
-   "code": "1f3e6",
-   "t0": 16.9,
-   "t1": 22.2,
+   "code": "1f680",
+   "t0": 16.1,
+   "t1": 20.85,
    "x": 880,
-   "y": 1150,
+   "y": 680,
    "size": 130
   },
   {
-   "code": "1f4bb",
-   "t0": 27.86,
-   "t1": 34.1,
+   "code": "26a0",
+   "t0": 31.0,
+   "t1": 41.4,
    "x": 880,
    "y": 1250,
-   "size": 130
-  },
-  {
-   "code": "1f4c8",
-   "t0": 35.4,
-   "t1": 39.6,
-   "x": 880,
-   "y": 1150,
-   "size": 130
+   "size": 120
   },
   {
    "code": "2b50",
-   "t0": 42.9,
-   "t1": 44.7,
+   "t0": 48.0,
+   "t1": 49.9,
    "x": 190,
    "y": 760,
    "size": 130
   },
   {
    "code": "1f447",
-   "t0": 43.3,
-   "t1": 44.7,
+   "t0": 48.4,
+   "t1": 49.9,
    "x": 890,
    "y": 760,
    "size": 130
   }
  ],
  "marks": [
-  3.06,
-  16.07,
-  27.06,
-  40.83
+  1.95,
+  20.1,
+  29.84,
+  43.86
  ],
  "accents": [
-  3.06,
-  16.07,
-  27.06,
-  35.34,
-  39.71
+  1.95,
+  10.99,
+  20.94,
+  30.92,
+  41.46
  ],
  "segments": [
-  3.0,
-  16.0,
-  27.0,
-  34.15,
-  39.71,
-  42.65
+  3.7,
+  10.95,
+  20.9,
+  30.88,
+  41.46,
+  47.8
  ],
- "cash": [],
+ "cash": [
+  16.1
+ ],
  "boom": [
-  22.26
+  28.0
  ],
- "bell": [
-  3.06
- ],
+ "bell": [],
  "capmap": {
-  "MTU": "MTU",
-  "Kapitalmarkttag.": "KAPITALMARKTTAG",
-  "Triebwerks-Boom": "TRIEBWERKE",
-  "UniCredit": "UNICREDIT",
-  "KI-Chipdesigner": "KI-CHIPS",
-  "Dienstagabend": "DIENSTAG",
-  "Lumentum.": "LUMENTUM",
-  "Inflationsdaten": "INFLATION",
-  "Watchlist,": "WATCHLIST",
-  "Kaufempfehlung.": "KEINE EMPFEHLUNG"
+  "siebenhundert": "+680 %",
+  "FIT": "FIT GROUP",
+  "GROUP": "FIT GROUP",
+  "FGN": "FGN",
+  "FITGUN.": "FITGUN",
+  "Recovery-Produkte": "RECOVERY",
+  "fünfundfünfzig": "10,55 €",
+  "zweiundachtzig": "82 €",
+  "Dreißigfache.": "30-FACH",
+  "Mini-Wert": "MINI-WERT",
+  "Pflichtmitteilung": "MELDUNG",
+  "Kapitalerhöhung.": "KAPITALERHÖHUNG",
+  "Wachstumsstory": "WACHSTUM"
  },
  "cover": {
-  "rubrik": "BÖRSENNEWS",
+  "rubrik": "SPEZIALAUSGABE",
   "lines": [
    [
-    "3 Aktien",
+    "FIT GROUP:",
+    "black"
+   ],
+   [
+    "+680 % seit IPO",
     "accent"
    ],
    [
-    "für Montag",
+    "– was steckt dahinter?",
     "black"
    ]
   ],
-  "pose": "explain",
+  "pose": "q",
   "mouth": "closed",
-  "file": "cover_3_aktien_montag",
+  "file": "cover_fit_group",
   "pen_w": 1150,
   "pen_dx": 20
  },
