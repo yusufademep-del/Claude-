@@ -5,11 +5,11 @@
  "music_lufs": -33,
  "sfx_gain": 0.45,
  "dof_blur": 6,
- "dur": 39.3,
- "topic": "HEUTE WICHTIG",
- "date_long": "01.12.2026",
+ "dur": 30.6,
+ "topic": "WERBUNG",
+ "date_long": "Empfehlungslink",
  "filter": {
-  "t1": 2.9,
+  "t1": 4.28,
   "fade": 0.9,
   "blur": 3,
   "strength": 0.5,
@@ -21,19 +21,19 @@
  },
  "banner": {
   "t0": 0.05,
-  "t1": 2.9,
+  "t1": 1.78,
   "y": 250,
   "size": 96,
   "lines": [
    [
     [
-     "NEUER MONAT",
+     "DU WILLST",
      "black"
     ]
    ],
    [
     [
-     "DAS IST HEUTE WICHTIG",
+     "INVESTIEREN STARTEN?",
      "gold"
     ]
    ]
@@ -41,7 +41,7 @@
  },
  "flashes": [
   [
-   37.3,
+   28.55,
    0.6,
    1.0
   ]
@@ -49,38 +49,34 @@
  "poses": [
   [
    0,
+   "q"
+  ],
+  [
+   1.81,
    "explain"
   ],
   [
-   2.92,
+   4.31,
    "explain"
   ],
   [
-   4.8,
-   "shock"
+   17.01,
+   "base"
   ],
   [
-   5.8,
+   17.81,
    "explain"
   ],
   [
-   8.49,
+   21.96,
    "explain"
   ],
   [
-   16.94,
+   27.28,
    "explain"
   ],
   [
-   22.89,
-   "explain"
-  ],
-  [
-   33.45,
-   "explain"
-  ],
-  [
-   37.36,
+   28.59,
    "base"
   ]
  ],
@@ -94,178 +90,146 @@
    "mid"
   ],
   [
-   1.1,
+   1.0,
    "full"
   ],
   [
-   6.54,
+   1.81,
    "close"
   ],
   [
-   8.45,
+   4.28,
    "full"
   ],
   [
-   33.45,
+   21.96,
    "close"
   ],
   [
-   36.4,
+   27.9,
    "full"
   ],
   [
-   37.3,
+   28.55,
    "full"
   ]
  ],
  "headlines": [
   {
-   "t0": 6.54,
-   "t1": 8.45,
-   "text": "3 TERMINE\nHEUTE",
+   "t0": 1.81,
+   "t1": 4.25,
+   "text": "NUTZ MEINEN LINK\n+ STARTBONUS",
    "y": 360,
-   "color2": "gold",
-   "size": 130
-  },
-  {
-   "t0": 23.79,
-   "t1": 26.7,
-   "text": "HEUTE ABEND:\nMARVELL",
-   "y": 360,
-   "color2": "gold",
-   "size": 120
-  },
-  {
-   "t0": 34.12,
-   "t1": 35.6,
-   "text": "NICHT VOR DEN\nZAHLEN ZOCKEN",
-   "y": 360,
-   "color2": "red",
+   "color2": "green",
    "size": 110
   },
   {
-   "t0": 35.62,
-   "t1": 37.28,
-   "text": "ERST SCHAUEN,\nDANN ENTSCHEIDEN",
+   "t0": 21.96,
+   "t1": 24.38,
+   "text": "BONUS NUR MIT\nEINLADUNGSLINK",
    "y": 360,
-   "color2": "green",
-   "size": 100
+   "color2": "gold",
+   "size": 108
   },
   {
-   "t0": 37.4,
-   "t1": 39.3,
+   "t0": 24.42,
+   "t1": 27.22,
+   "text": "LINK IN DER BIO\nANTIPPEN!",
+   "y": 360,
+   "color2": "green",
+   "size": 116
+  },
+  {
+   "t0": 27.28,
+   "t1": 28.52,
+   "text": "INVESTIEREN\nBIRGT RISIKEN",
+   "y": 360,
+   "color2": "red",
+   "size": 116
+  },
+  {
+   "t0": 28.65,
+   "t1": 30.6,
    "text": "FOLG\nBÖRSENLEHRE",
    "y": 360
   },
   {
-   "t0": 38.1,
-   "t1": 39.3,
+   "t0": 29.3,
+   "t1": 30.6,
    "text": "KEINE ANLAGEBERATUNG",
    "y": 640,
    "size": 56,
    "color": "lgrey"
   }
  ],
- "counts": [
-  {
-   "t0": 3.62,
-   "t1": 6.5,
-   "from": 0,
-   "to": -0.27,
-   "dec": 2,
-   "suffix": " %",
-   "color": "red",
-   "y": 430,
-   "size": 160,
-   "sub": "DAX · SCHLUSS MONTAG 30.11.",
-   "sub_t": 4.0,
-   "dur": 0.6,
-   "stroke": 8
-  }
- ],
+ "counts": [],
  "cards": [
   {
-   "t0": 8.49,
-   "t1": 16.85,
+   "t0": 4.31,
+   "t1": 16.9,
    "y": 330,
-   "title": "Inflation Eurozone",
-   "tag": "11:00",
-   "sub": "Schnellschätzung November",
+   "title": "So geht's",
+   "tag": "3 SCHRITTE",
+   "sub": "Konto bei Trade Republic",
    "rows": [
     {
-     "t": 11.72,
-     "label": "Erwartung",
-     "value": "3,9 %",
-     "size": 58
-    },
-    {
-     "t": 13.05,
-     "label": "Oktober",
-     "value": "4,0 %",
-     "size": 58
-    },
-    {
-     "t": 14.75,
-     "label": "Sinkt sie …",
-     "value": "weniger Zinsdruck",
-     "size": 42,
-     "color": "green"
-    }
-   ],
-   "footer": "Prognose laut Volkswirten (via Der Aktionär)"
-  },
-  {
-   "t0": 16.94,
-   "t1": 22.8,
-   "y": 330,
-   "title": "ISM-Index",
-   "tag": "16:00",
-   "sub": "Einkaufsmanager US-Industrie",
-   "rows": [
-    {
-     "t": 18.09,
-     "label": "Misst",
-     "value": "US-Industrie",
-     "size": 50
-    },
-    {
-     "t": 21.36,
-     "label": "Zeigt",
-     "value": "Lage der Fabriken",
-     "size": 44
-    }
-   ],
-   "footer": "Konsens ca. 55,2 nach 55,5 (Newsquawk)"
-  },
-  {
-   "t0": 26.74,
-   "t1": 33.4,
-   "y": 330,
-   "title": "Marvell",
-   "tag": "NACH US-SCHLUSS",
-   "sub": "KI-Chipdesigner · Quartalszahlen",
-   "rows": [
-    {
-     "t": 26.74,
-     "label": "Erste Zahlen seit",
-     "value": "Lumentum-Deal",
+     "t": 5.01,
+     "label": "1 · Link in der Bio",
+     "value": "Konto eröffnen",
      "size": 44
     },
     {
-     "t": 28.8,
-     "label": "Umsatz erwartet",
-     "value": "ca. 3,15 Mrd. $",
-     "size": 46,
+     "t": 10.02,
+     "label": "2 · In 21 Tagen",
+     "value": "100 € einzahlen",
+     "size": 44
+    },
+    {
+     "t": 12.07,
+     "label": "    + 3 Investments",
+     "value": "z. B. ETFs",
+     "size": 44
+    },
+    {
+     "t": 14.57,
+     "label": "3 · Für dich",
+     "value": "Onboarding-Bonus",
+     "size": 44,
+     "color": "green"
+    }
+   ],
+   "footer": "Bedingungen laut Trade Republic · Stand 01.12.2026"
+  },
+  {
+   "t0": 17.01,
+   "t1": 21.9,
+   "y": 330,
+   "title": "Ganz ehrlich",
+   "tag": "TRANSPARENZ",
+   "sub": "Was ich davon habe",
+   "rows": [
+    {
+     "t": 18.54,
+     "label": "Dauer",
+     "value": "2 Monate",
+     "size": 54
+    },
+    {
+     "t": 19.34,
+     "label": "Ich bekomme",
+     "value": "5 % Zinsen",
+     "size": 54,
      "color": "green"
     },
     {
-     "t": 31.93,
-     "label": "Kann bewegen",
-     "value": "KI-Chipwerte",
-     "size": 46
+     "t": 20.87,
+     "label": "Wir beide",
+     "value": "profitieren",
+     "size": 54,
+     "color": "green"
     }
    ],
-   "footer": "Konsens laut Der Aktionär"
+   "footer": "Empfehlungsprogramm · max. 4 Einladungen"
   }
  ],
  "toppills": [],
@@ -273,117 +237,132 @@
  "dimlines": [],
  "emojis": [
   {
-   "code": "1f440",
-   "t0": 0.3,
-   "t1": 2.85,
+   "code": "1f914",
+   "t0": 0.2,
+   "t1": 1.78,
    "x": 880,
-   "y": 1250,
-   "size": 130
+   "y": 1000,
+   "size": 140
   },
   {
-   "code": "1f4c9",
-   "t0": 3.7,
-   "t1": 6.5,
-   "x": 880,
+   "code": "1f381",
+   "t0": 3.41,
+   "t1": 4.25,
+   "x": 860,
    "y": 1050,
-   "size": 130
+   "size": 150
   },
   {
-   "code": "1f1ea-1f1fa",
-   "t0": 9.4,
-   "t1": 16.85,
+   "code": "1f517",
+   "t0": 6.12,
+   "t1": 16.9,
    "x": 880,
    "y": 1250,
    "size": 120
   },
   {
-   "code": "1f3ed",
-   "t0": 18.1,
-   "t1": 22.8,
+   "code": "1f91d",
+   "t0": 20.87,
+   "t1": 21.9,
    "x": 880,
-   "y": 1250,
+   "y": 1200,
    "size": 130
   },
   {
-   "code": "1f4bb",
-   "t0": 24.6,
-   "t1": 33.4,
+   "code": "1f447",
+   "t0": 24.83,
+   "t1": 27.22,
+   "x": 860,
+   "y": 1000,
+   "size": 160
+  },
+  {
+   "code": "26a0",
+   "t0": 27.3,
+   "t1": 28.52,
    "x": 880,
-   "y": 1250,
-   "size": 130
+   "y": 1000,
+   "size": 120
   },
   {
    "code": "2b50",
-   "t0": 37.5,
-   "t1": 39.3,
+   "t0": 28.8,
+   "t1": 30.6,
    "x": 190,
    "y": 760,
    "size": 130
   },
   {
    "code": "1f447",
-   "t0": 37.9,
-   "t1": 39.3,
+   "t0": 29.2,
+   "t1": 30.6,
    "x": 890,
    "y": 760,
    "size": 130
   }
  ],
  "marks": [
-  2.92,
-  8.49,
-  23.79,
-  34.12
+  1.81,
+  3.41,
+  16.0,
+  22.54,
+  24.83
  ],
  "accents": [
-  2.92,
-  8.49,
-  16.94,
-  22.89,
-  33.45
+  1.81,
+  4.31,
+  17.01,
+  21.96,
+  24.42
  ],
  "segments": [
-  2.9,
-  8.45,
-  16.9,
-  22.85,
-  33.45,
-  37.3
+  4.28,
+  16.95,
+  21.96,
+  24.42,
+  27.28,
+  28.55
  ],
  "cash": [
-  28.8
+  16.0,
+  19.34
  ],
- "boom": [
-  4.8
- ],
+ "boom": [],
  "bell": [
-  8.49,
-  16.94
+  3.41,
+  24.83
  ],
  "capmap": {
-  "Eurozone.": "EUROZONE",
-  "ISM-Index": "ISM",
-  "US-Industrie.": "INDUSTRIE",
-  "Lumentum-Übernahme.": "LUMENTUM",
-  "KI-Chipwerte": "KI-CHIPS",
-  "Highlight:": "HIGHLIGHT",
-  "Marvell": "MARVELL"
+  "Link": "LINK",
+  "Startbonus!": "STARTBONUS",
+  "einundzwanzig": "21 TAGE",
+  "hundert": "100 €",
+  "Investments": "3 INVESTMENTS",
+  "Onboarding-Bonus!": "BONUS",
+  "Einladungslink.": "LINK",
+  "Republic": "TRADE REPUBLIC",
+  "Trade": "TRADE REPUBLIC",
+  "Bio": "LINK IN BIO"
  },
  "cover": {
-  "rubrik": "BÖRSENNEWS",
+  "rubrik": "WERBUNG",
   "lines": [
    [
-    "Das ist heute",
+    "Trade Republic:",
     "black"
    ],
    [
-    "wichtig!",
+    "Startbonus",
     "accent"
+   ],
+   [
+    "über meinen Link",
+    "black"
    ]
   ],
   "pose": "explain",
   "mouth": "closed",
-  "file": "cover_heute_wichtig_1dez",
+  "file": "cover_tr_einladung",
   "pen_w": 1150,
   "pen_dx": 20
  },
