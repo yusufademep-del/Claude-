@@ -1,0 +1,370 @@
+{
+ "fps": 60,
+ "channel": "börsenlehre",
+ "shot_dur": 0.6,
+ "music_lufs": -33,
+ "sfx_gain": 0.45,
+ "dof_blur": 6,
+ "dur": 30.6,
+ "topic": "WERBUNG",
+ "date_long": "Empfehlungslink",
+ "filter": {
+  "t1": 4.28,
+  "fade": 0.9,
+  "blur": 3,
+  "strength": 0.5,
+  "tint": [
+   246,
+   206,
+   222
+  ]
+ },
+ "banner": {
+  "t0": 0.05,
+  "t1": 1.78,
+  "y": 250,
+  "size": 96,
+  "lines": [
+   [
+    [
+     "DU WILLST",
+     "black"
+    ]
+   ],
+   [
+    [
+     "INVESTIEREN STARTEN?",
+     "gold"
+    ]
+   ]
+  ]
+ },
+ "flashes": [
+  [
+   28.55,
+   0.6,
+   1.0
+  ]
+ ],
+ "poses": [
+  [
+   0,
+   "q"
+  ],
+  [
+   1.81,
+   "explain"
+  ],
+  [
+   4.31,
+   "explain"
+  ],
+  [
+   17.01,
+   "base"
+  ],
+  [
+   17.81,
+   "explain"
+  ],
+  [
+   21.96,
+   "explain"
+  ],
+  [
+   27.28,
+   "explain"
+  ],
+  [
+   28.59,
+   "base"
+  ]
+ ],
+ "shots": [
+  [
+   0,
+   "full"
+  ],
+  [
+   0.05,
+   "mid"
+  ],
+  [
+   1.0,
+   "full"
+  ],
+  [
+   1.81,
+   "close"
+  ],
+  [
+   4.28,
+   "full"
+  ],
+  [
+   21.96,
+   "close"
+  ],
+  [
+   27.9,
+   "full"
+  ],
+  [
+   28.55,
+   "full"
+  ]
+ ],
+ "headlines": [
+  {
+   "t0": 1.81,
+   "t1": 4.25,
+   "text": "NUTZ MEINEN LINK\n+ STARTBONUS",
+   "y": 360,
+   "color2": "green",
+   "size": 110
+  },
+  {
+   "t0": 21.96,
+   "t1": 24.38,
+   "text": "BONUS NUR MIT\nEINLADUNGSLINK",
+   "y": 360,
+   "color2": "gold",
+   "size": 108
+  },
+  {
+   "t0": 24.42,
+   "t1": 27.22,
+   "text": "LINK IN DER BIO\nANTIPPEN!",
+   "y": 360,
+   "color2": "green",
+   "size": 116
+  },
+  {
+   "t0": 27.28,
+   "t1": 28.52,
+   "text": "INVESTIEREN\nBIRGT RISIKEN",
+   "y": 360,
+   "color2": "red",
+   "size": 116
+  },
+  {
+   "t0": 28.65,
+   "t1": 30.6,
+   "text": "FOLG\nBÖRSENLEHRE",
+   "y": 360
+  },
+  {
+   "t0": 29.3,
+   "t1": 30.6,
+   "text": "KEINE ANLAGEBERATUNG",
+   "y": 640,
+   "size": 56,
+   "color": "lgrey"
+  }
+ ],
+ "counts": [],
+ "cards": [
+  {
+   "t0": 4.31,
+   "t1": 16.9,
+   "y": 330,
+   "title": "So geht's",
+   "tag": "3 SCHRITTE",
+   "sub": "Konto bei Trade Republic",
+   "rows": [
+    {
+     "t": 5.01,
+     "label": "1 · Link in der Bio",
+     "value": "Konto eröffnen",
+     "size": 44
+    },
+    {
+     "t": 10.02,
+     "label": "2 · In 21 Tagen",
+     "value": "100 € einzahlen",
+     "size": 44
+    },
+    {
+     "t": 12.07,
+     "label": "    + 3 Investments",
+     "value": "z. B. ETFs",
+     "size": 44
+    },
+    {
+     "t": 14.57,
+     "label": "3 · Für dich",
+     "value": "Onboarding-Bonus",
+     "size": 44,
+     "color": "green"
+    }
+   ],
+   "footer": "Bedingungen laut Trade Republic · Stand 01.12.2026"
+  },
+  {
+   "t0": 17.01,
+   "t1": 21.9,
+   "y": 330,
+   "title": "Ganz ehrlich",
+   "tag": "TRANSPARENZ",
+   "sub": "Was ich davon habe",
+   "rows": [
+    {
+     "t": 18.54,
+     "label": "Dauer",
+     "value": "2 Monate",
+     "size": 54
+    },
+    {
+     "t": 19.34,
+     "label": "Ich bekomme",
+     "value": "5 % Zinsen",
+     "size": 54,
+     "color": "green"
+    },
+    {
+     "t": 20.87,
+     "label": "Wir beide",
+     "value": "profitieren",
+     "size": 54,
+     "color": "green"
+    }
+   ],
+   "footer": "Empfehlungsprogramm · max. 4 Einladungen"
+  }
+ ],
+ "toppills": [],
+ "labels": [],
+ "dimlines": [],
+ "emojis": [
+  {
+   "code": "1f914",
+   "t0": 0.2,
+   "t1": 1.78,
+   "x": 880,
+   "y": 1000,
+   "size": 140
+  },
+  {
+   "code": "1f381",
+   "t0": 3.41,
+   "t1": 4.25,
+   "x": 860,
+   "y": 1050,
+   "size": 150
+  },
+  {
+   "code": "1f517",
+   "t0": 6.12,
+   "t1": 16.9,
+   "x": 880,
+   "y": 1250,
+   "size": 120
+  },
+  {
+   "code": "1f91d",
+   "t0": 20.87,
+   "t1": 21.9,
+   "x": 880,
+   "y": 1200,
+   "size": 130
+  },
+  {
+   "code": "1f447",
+   "t0": 24.83,
+   "t1": 27.22,
+   "x": 860,
+   "y": 1000,
+   "size": 160
+  },
+  {
+   "code": "26a0",
+   "t0": 27.3,
+   "t1": 28.52,
+   "x": 880,
+   "y": 1000,
+   "size": 120
+  },
+  {
+   "code": "2b50",
+   "t0": 28.8,
+   "t1": 30.6,
+   "x": 190,
+   "y": 760,
+   "size": 130
+  },
+  {
+   "code": "1f447",
+   "t0": 29.2,
+   "t1": 30.6,
+   "x": 890,
+   "y": 760,
+   "size": 130
+  }
+ ],
+ "marks": [
+  1.81,
+  3.41,
+  16.0,
+  22.54,
+  24.83
+ ],
+ "accents": [
+  1.81,
+  4.31,
+  17.01,
+  21.96,
+  24.42
+ ],
+ "segments": [
+  4.28,
+  16.95,
+  21.96,
+  24.42,
+  27.28,
+  28.55
+ ],
+ "cash": [
+  16.0,
+  19.34
+ ],
+ "boom": [],
+ "bell": [
+  3.41,
+  24.83
+ ],
+ "capmap": {
+  "Link": "LINK",
+  "Startbonus!": "STARTBONUS",
+  "einundzwanzig": "21 TAGE",
+  "hundert": "100 €",
+  "Investments": "3 INVESTMENTS",
+  "Onboarding-Bonus!": "BONUS",
+  "Einladungslink.": "LINK",
+  "Republic": "TRADE REPUBLIC",
+  "Trade": "TRADE REPUBLIC",
+  "Bio": "LINK IN BIO"
+ },
+ "cover": {
+  "rubrik": "WERBUNG",
+  "lines": [
+   [
+    "Trade Republic:",
+    "black"
+   ],
+   [
+    "Startbonus",
+    "accent"
+   ],
+   [
+    "über meinen Link",
+    "black"
+   ]
+  ],
+  "pose": "explain",
+  "mouth": "closed",
+  "file": "cover_tr_einladung",
+  "pen_w": 1150,
+  "pen_dx": 20
+ },
+ "music": "music_dez.mp3"
+}

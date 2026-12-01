@@ -11,7 +11,7 @@ ANTON = f"{SP}/pkgs/expo-google-fonts-anton-0.2.3/package/Anton_400Regular.ttf"
 CFG = json.load(open(f"{D}/compose4.json"))["cover"]
 RUB = {"BÖRSENNEWS": ((46, 125, 50), (221, 238, 224)), "SPEZIALAUSGABE": ((211, 38, 38), (249, 223, 230)),
        "ERKLÄRT": ((95, 95, 100), (228, 227, 240)),
-       "WERBUNG": ((30, 30, 34), (228, 227, 240))}
+       "WERBUNG": ((46, 125, 50), (221, 238, 224))}
 accent, pastel = RUB[CFG["rubrik"]]
 COLS = {"black": (17, 17, 17), "accent": accent, "grey": (95, 95, 100)}
 im = Image.new("RGB", (W, H), (255, 255, 255)); d = ImageDraw.Draw(im)
