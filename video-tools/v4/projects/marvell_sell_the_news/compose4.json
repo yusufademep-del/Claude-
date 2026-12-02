@@ -1,0 +1,388 @@
+{
+ "fps": 60,
+ "channel": "börsenlehre",
+ "shot_dur": 0.6,
+ "music_lufs": -33,
+ "sfx_gain": 0.45,
+ "dof_blur": 6,
+ "dur": 43.0,
+ "topic": "SELL THE NEWS",
+ "date_long": "02.12.2026",
+ "filter": {
+  "t1": 2.85,
+  "fade": 0.9,
+  "blur": 3,
+  "strength": 0.5,
+  "tint": [
+   246,
+   206,
+   222
+  ]
+ },
+ "banner": {
+  "t0": 0.05,
+  "t1": 2.8,
+  "y": 250,
+  "size": 96,
+  "lines": [
+   [
+    [
+     "REKORDUMSATZ –",
+     "black"
+    ]
+   ],
+   [
+    [
+     "AKTIE FÄLLT?",
+     "red"
+    ]
+   ]
+  ]
+ },
+ "flashes": [
+  [
+   40.95,
+   0.6,
+   1.0
+  ]
+ ],
+ "poses": [
+  [
+   0,
+   "q"
+  ],
+  [
+   2.85,
+   "explain"
+  ],
+  [
+   11.3,
+   "shock"
+  ],
+  [
+   12.5,
+   "explain"
+  ],
+  [
+   14.26,
+   "q"
+  ],
+  [
+   15.65,
+   "explain"
+  ],
+  [
+   30.68,
+   "explain"
+  ],
+  [
+   37.91,
+   "explain"
+  ],
+  [
+   41.01,
+   "base"
+  ]
+ ],
+ "shots": [
+  [
+   0,
+   "full"
+  ],
+  [
+   0.05,
+   "mid"
+  ],
+  [
+   1.0,
+   "full"
+  ],
+  [
+   14.26,
+   "close"
+  ],
+  [
+   15.6,
+   560,
+   2700
+  ],
+  [
+   30.6,
+   "full"
+  ],
+  [
+   37.91,
+   "close"
+  ],
+  [
+   40.3,
+   "full"
+  ],
+  [
+   40.95,
+   "full"
+  ]
+ ],
+ "headlines": [
+  {
+   "t0": 14.26,
+   "t1": 15.6,
+   "text": "WIE PASST DAS\nZUSAMMEN?",
+   "y": 360,
+   "size": 110
+  },
+  {
+   "t0": 31.37,
+   "t1": 32.48,
+   "text": "SELL THE NEWS",
+   "y": 360,
+   "color": "red",
+   "size": 130
+  },
+  {
+   "t0": 32.52,
+   "t1": 35.35,
+   "text": "KAUFEN AUF DAS GERÜCHT –\nVERKAUFEN AUF DIE NACHRICHT",
+   "y": 360,
+   "color2": "red",
+   "size": 78
+  },
+  {
+   "t0": 38.58,
+   "t1": 40.9,
+   "text": "NICHT DIE ZAHL ZÄHLT –\nSONDERN DIE ERWARTUNG",
+   "y": 360,
+   "color2": "green",
+   "size": 88
+  },
+  {
+   "t0": 41.05,
+   "t1": 43.0,
+   "text": "FOLG\nBÖRSENLEHRE",
+   "y": 360
+  },
+  {
+   "t0": 41.8,
+   "t1": 43.0,
+   "text": "KEINE ANLAGEBERATUNG",
+   "y": 640,
+   "size": 56,
+   "color": "lgrey"
+  }
+ ],
+ "counts": [
+  {
+   "t0": 12.87,
+   "t1": 14.2,
+   "from": 0,
+   "to": -5,
+   "dec": 0,
+   "prefix": "ca. ",
+   "suffix": " %",
+   "color": "red",
+   "y": 430,
+   "size": 160,
+   "sub": "MARVELL · NACHBÖRSLICH 01.12.",
+   "sub_t": 13.1,
+   "dur": 0.5,
+   "stroke": 8
+  }
+ ],
+ "cards": [
+  {
+   "t0": 2.85,
+   "t1": 11.25,
+   "y": 330,
+   "title": "Marvell · Q3-Zahlen",
+   "tag": "01.12.",
+   "sub": "KI-Chipdesigner",
+   "rows": [
+    {
+     "t": 4.94,
+     "label": "Umsatz",
+     "value": "3,155 Mrd. $",
+     "size": 52,
+     "color": "green"
+    },
+    {
+     "t": 7.58,
+     "label": "Wachstum",
+     "count": {
+      "from": 0,
+      "to": 52,
+      "dec": 0,
+      "prefix": "+ ",
+      "suffix": " %",
+      "dur": 0.6
+     },
+     "color": "green"
+    },
+    {
+     "t": 9.32,
+     "label": "Ausblick Q4",
+     "value": "3,9 Mrd. $",
+     "size": 52,
+     "color": "green"
+    }
+   ],
+   "footer": "Erwartet für Q4: ca. 3,75 Mrd. $"
+  },
+  {
+   "t0": 15.65,
+   "t1": 30.6,
+   "y": 330,
+   "title": "Warum fällt die Aktie?",
+   "tag": "3 GRÜNDE",
+   "sub": "Gute Zahlen, schlechte Reaktion",
+   "rows": [
+    {
+     "t": 18.89,
+     "label": "1 · Vorher gestiegen",
+     "value": "+6 % am Tag",
+     "size": 46
+    },
+    {
+     "t": 23.27,
+     "label": "2 · Gewinnmarge",
+     "value": "gesunken",
+     "size": 50,
+     "color": "red"
+    },
+    {
+     "t": 29.77,
+     "label": "3 · Lumentum-Deal",
+     "value": "Verwässerung",
+     "size": 46,
+     "color": "red"
+    }
+   ],
+   "footer": "laut Analysten-Kommentaren (Benzinga, TipRanks)"
+  }
+ ],
+ "toppills": [
+  {
+   "t0": 35.41,
+   "t1": 37.85,
+   "text": "Letzte Woche Dell – jetzt Marvell",
+   "y": 300
+  }
+ ],
+ "labels": [],
+ "dimlines": [],
+ "emojis": [
+  {
+   "code": "1f914",
+   "t0": 0.2,
+   "t1": 2.8,
+   "x": 880,
+   "y": 1000,
+   "size": 140
+  },
+  {
+   "code": "1f4bb",
+   "t0": 3.6,
+   "t1": 11.2,
+   "x": 880,
+   "y": 1250,
+   "size": 130
+  },
+  {
+   "code": "1f4c9",
+   "t0": 12.0,
+   "t1": 14.2,
+   "x": 880,
+   "y": 1050,
+   "size": 140
+  },
+  {
+   "code": "1f4b8",
+   "t0": 31.4,
+   "t1": 37.85,
+   "x": 880,
+   "y": 1200,
+   "size": 130
+  },
+  {
+   "code": "2b50",
+   "t0": 41.2,
+   "t1": 43.0,
+   "x": 190,
+   "y": 760,
+   "size": 130
+  },
+  {
+   "code": "1f447",
+   "t0": 41.6,
+   "t1": 43.0,
+   "x": 890,
+   "y": 760,
+   "size": 130
+  }
+ ],
+ "marks": [
+  0.1,
+  11.3,
+  31.37,
+  38.58
+ ],
+ "accents": [
+  2.85,
+  11.3,
+  15.65,
+  30.68,
+  37.91
+ ],
+ "segments": [
+  2.85,
+  11.25,
+  15.6,
+  30.6,
+  37.91,
+  40.95
+ ],
+ "cash": [
+  4.94
+ ],
+ "boom": [
+  12.87,
+  21.5
+ ],
+ "bell": [],
+ "capmap": {
+  "Rekordumsatz": "REKORDUMSATZ",
+  "Marvell": "MARVELL",
+  "Marvell.": "MARVELL",
+  "zweiundfünfzig": "+52 %",
+  "nachbörslich": "NACHBÖRSLICH",
+  "Gewinnmarge": "MARGE",
+  "Lumentum-Übernahme": "LUMENTUM",
+  "verwässern.": "VERWÄSSERN",
+  "„Sell": "SELL THE NEWS",
+  "the": "SELL THE NEWS",
+  "News“:": "SELL THE NEWS",
+  "Gerücht,": "GERÜCHT",
+  "Nachricht.": "NACHRICHT",
+  "Erwartung.": "ERWARTUNG",
+  "News“": "SELL THE NEWS",
+  "Sell": "SELL THE NEWS"
+ },
+ "cover": {
+  "rubrik": "SPEZIALAUSGABE",
+  "lines": [
+   [
+    "Rekordumsatz –",
+    "black"
+   ],
+   [
+    "Aktie fällt trotzdem?",
+    "accent"
+   ]
+  ],
+  "pose": "q",
+  "mouth": "closed",
+  "file": "cover_marvell_sell_the_news",
+  "pen_w": 1150,
+  "pen_dx": 20
+ },
+ "music": "music_dez.mp3"
+}
