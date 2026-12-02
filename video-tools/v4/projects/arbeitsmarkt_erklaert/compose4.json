@@ -1,0 +1,429 @@
+{
+ "fps": 60,
+ "channel": "börsenlehre",
+ "shot_dur": 0.6,
+ "music_lufs": -33,
+ "sfx_gain": 0.45,
+ "dof_blur": 6,
+ "dur": 47.2,
+ "topic": "ARBEITSMARKT",
+ "date_long": "ERKLÄRT",
+ "filter": {
+  "t1": 3.85,
+  "fade": 0.9,
+  "blur": 3,
+  "strength": 0.5,
+  "tint": [
+   246,
+   206,
+   222
+  ]
+ },
+ "banner": {
+  "t0": 0.05,
+  "t1": 3.1,
+  "y": 250,
+  "size": 96,
+  "lines": [
+   [
+    [
+     "FREITAG",
+     "black"
+    ],
+    [
+     "14:30",
+     "gold"
+    ]
+   ],
+   [
+    [
+     "DIE BÖRSE ZITTERT",
+     "black"
+    ]
+   ]
+  ]
+ },
+ "flashes": [
+  [
+   44.98,
+   0.6,
+   1.0
+  ]
+ ],
+ "poses": [
+  [
+   0,
+   "shock"
+  ],
+  [
+   1.2,
+   "explain"
+  ],
+  [
+   3.13,
+   "q"
+  ],
+  [
+   3.9,
+   "explain"
+  ],
+  [
+   11.62,
+   "explain"
+  ],
+  [
+   18.43,
+   "shock"
+  ],
+  [
+   19.5,
+   "explain"
+  ],
+  [
+   29.67,
+   "explain"
+  ],
+  [
+   33.7,
+   "explain"
+  ],
+  [
+   39.47,
+   "explain"
+  ],
+  [
+   45.04,
+   "base"
+  ]
+ ],
+ "shots": [
+  [
+   0,
+   "full"
+  ],
+  [
+   0.05,
+   "mid"
+  ],
+  [
+   1.0,
+   "full"
+  ],
+  [
+   3.13,
+   "close"
+  ],
+  [
+   3.85,
+   "full"
+  ],
+  [
+   18.43,
+   "close"
+  ],
+  [
+   21.5,
+   560,
+   2700
+  ],
+  [
+   29.62,
+   "full"
+  ],
+  [
+   33.65,
+   560,
+   2700
+  ],
+  [
+   39.47,
+   "close"
+  ],
+  [
+   44.3,
+   "full"
+  ],
+  [
+   44.98,
+   "full"
+  ]
+ ],
+ "headlines": [
+  {
+   "t0": 3.13,
+   "t1": 3.85,
+   "text": "WARUM?",
+   "y": 360,
+   "size": 150
+  },
+  {
+   "t0": 19.03,
+   "t1": 21.45,
+   "text": "GUTE JOBZAHLEN =\nSCHLECHT FÜR AKTIEN?",
+   "y": 360,
+   "color2": "red",
+   "size": 96
+  },
+  {
+   "t0": 40.56,
+   "t1": 44.95,
+   "text": "NICHT GUT ODER SCHLECHT –\nSONDERN BESSER ALS ERWARTET?",
+   "y": 360,
+   "color2": "green",
+   "size": 74
+  },
+  {
+   "t0": 45.1,
+   "t1": 47.2,
+   "text": "FOLG\nBÖRSENLEHRE",
+   "y": 360
+  },
+  {
+   "t0": 45.8,
+   "t1": 47.2,
+   "text": "KEINE ANLAGEBERATUNG",
+   "y": 640,
+   "size": 56,
+   "color": "lgrey"
+  }
+ ],
+ "counts": [],
+ "cards": [
+  {
+   "t0": 3.9,
+   "t1": 11.55,
+   "y": 330,
+   "title": "US-Arbeitsmarktbericht",
+   "tag": "FR 14:30",
+   "sub": "erscheint am 1. Freitag im Monat",
+   "rows": [
+    {
+     "t": 6.3,
+     "label": "Misst",
+     "value": "neue Jobs in den USA",
+     "size": 42
+    },
+    {
+     "t": 8.31,
+     "label": "Ohne",
+     "value": "Landwirtschaft",
+     "size": 46
+    },
+    {
+     "t": 10.12,
+     "label": "Name",
+     "value": "Nonfarm Payrolls",
+     "size": 46,
+     "color": "green"
+    }
+   ],
+   "footer": "Quelle: US Bureau of Labor Statistics"
+  },
+  {
+   "t0": 11.62,
+   "t1": 18.38,
+   "y": 330,
+   "title": "Die Fed hat 2 Ziele",
+   "tag": "US-NOTENBANK",
+   "sub": "das „duale Mandat“",
+   "rows": [
+    {
+     "t": 15.65,
+     "label": "Ziel 1",
+     "value": "stabile Preise",
+     "size": 50,
+     "color": "green"
+    },
+    {
+     "t": 16.83,
+     "label": "Ziel 2",
+     "value": "viele Jobs",
+     "size": 50,
+     "color": "green"
+    }
+   ],
+   "footer": "Arbeitsmarkt + Inflation entscheiden über die Zinsen"
+  },
+  {
+   "t0": 21.57,
+   "t1": 29.6,
+   "y": 330,
+   "title": "Die Kettenreaktion",
+   "tag": "GUTE ZAHLEN",
+   "sub": "warum Aktien trotzdem fallen können",
+   "rows": [
+    {
+     "t": 23.44,
+     "label": "Viele Jobs →",
+     "value": "mehr Lohn",
+     "size": 46
+    },
+    {
+     "t": 24.0,
+     "label": "Mehr Lohn →",
+     "value": "höhere Preise",
+     "size": 46
+    },
+    {
+     "t": 25.25,
+     "label": "Höhere Preise →",
+     "value": "Zinserhöhung",
+     "size": 46,
+     "color": "red"
+    },
+    {
+     "t": 28.1,
+     "label": "Höhere Zinsen →",
+     "value": "Aktien fallen",
+     "size": 46,
+     "color": "red"
+    }
+   ],
+   "footer": "vereinfachte Darstellung"
+  }
+ ],
+ "toppills": [],
+ "labels": [
+  {
+   "t0": 30.96,
+   "t1": 33.6,
+   "x": 140,
+   "y": 300,
+   "w": 800,
+   "h": 190,
+   "title": "Zu schwach = Rezessionsangst",
+   "sub": "auch das drückt die Kurse",
+   "size": 46
+  },
+  {
+   "t0": 35.48,
+   "t1": 39.4,
+   "x": 140,
+   "y": 300,
+   "w": 800,
+   "h": 190,
+   "title": "Diesen Freitag erwartet: ca. 90.000",
+   "sub": "Oktober: 165.000 · Konsens laut Newsquawk",
+   "size": 42
+  }
+ ],
+ "dimlines": [],
+ "emojis": [
+  {
+   "code": "1f477",
+   "t0": 6.3,
+   "t1": 11.55,
+   "x": 880,
+   "y": 1250,
+   "size": 130
+  },
+  {
+   "code": "1f3e6",
+   "t0": 12.52,
+   "t1": 18.38,
+   "x": 880,
+   "y": 1250,
+   "size": 130
+  },
+  {
+   "code": "1f92f",
+   "t0": 18.43,
+   "t1": 21.45,
+   "x": 860,
+   "y": 1050,
+   "size": 140
+  },
+  {
+   "code": "1f4c9",
+   "t0": 31.0,
+   "t1": 33.6,
+   "x": 880,
+   "y": 1250,
+   "size": 130
+  },
+  {
+   "code": "2b50",
+   "t0": 45.2,
+   "t1": 47.2,
+   "x": 190,
+   "y": 760,
+   "size": 130
+  },
+  {
+   "code": "1f447",
+   "t0": 45.6,
+   "t1": 47.2,
+   "x": 890,
+   "y": 760,
+   "size": 130
+  }
+ ],
+ "marks": [
+  0.1,
+  10.12,
+  19.03,
+  40.56
+ ],
+ "accents": [
+  3.13,
+  11.62,
+  18.43,
+  21.57,
+  29.67,
+  33.7,
+  39.47
+ ],
+ "segments": [
+  3.85,
+  11.58,
+  18.43,
+  21.5,
+  29.62,
+  33.65,
+  39.47,
+  44.98
+ ],
+ "cash": [],
+ "boom": [
+  26.96
+ ],
+ "bell": [
+  0.1
+ ],
+ "capmap": {
+  "US-Arbeitsmarktbericht!": "JOBS-BERICHT",
+  "„Nonfarm": "NONFARM",
+  "Payrolls“": "PAYROLLS",
+  "US-Notenbank": "FED",
+  "Landwirtschaft.": "LANDWIRTSCHAFT",
+  "Jobzahlen": "JOBZAHLEN",
+  "neunzigtausend": "90.000",
+  "hundertfünfundsechzigtausend": "165.000",
+  "Rezession": "REZESSION",
+  "attraktiv.": "ATTRAKTIV",
+  "erwartet.": "ERWARTET"
+ },
+ "cover": {
+  "rubrik": "ERKLÄRT",
+  "lines": [
+   [
+    "Freitag 14:30:",
+    "black"
+   ],
+   [
+    "Warum die Börse",
+    "accent"
+   ],
+   [
+    "zittert",
+    "black"
+   ]
+  ],
+  "pose": "q",
+  "mouth": "closed",
+  "file": "cover_arbeitsmarkt_erklaert",
+  "pen_w": 1150,
+  "pen_dx": 20
+ },
+ "music": "music_dez.mp3"
+}
