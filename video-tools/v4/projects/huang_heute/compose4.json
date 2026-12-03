@@ -1,0 +1,393 @@
+{
+ "fps": 60,
+ "channel": "börsenlehre",
+ "shot_dur": 0.6,
+ "music_lufs": -33,
+ "sfx_gain": 0.45,
+ "dof_blur": 6,
+ "dur": 45.3,
+ "topic": "NVIDIA",
+ "date_long": "03.12.2026",
+ "filter": {
+  "t1": 3.769,
+  "fade": 0.9,
+  "blur": 3,
+  "strength": 0.5,
+  "tint": [
+   246,
+   206,
+   222
+  ]
+ },
+ "banner": {
+  "t0": 0.05,
+  "t1": 3.769,
+  "y": 250,
+  "size": 96,
+  "lines": [
+   [
+    [
+     "JENSEN HUANG",
+     "black"
+    ]
+   ],
+   [
+    [
+     "MUSS AUSSAGEN",
+     "red"
+    ]
+   ]
+  ]
+ },
+ "flashes": [
+  [
+   43.161,
+   0.6,
+   1.0
+  ]
+ ],
+ "poses": [
+  [
+   0.0,
+   "shock"
+  ],
+  [
+   1.056,
+   "explain"
+  ],
+  [
+   8.489,
+   "explain"
+  ],
+  [
+   13.743,
+   "q"
+  ],
+  [
+   15.2,
+   "explain"
+  ],
+  [
+   17.387,
+   "explain"
+  ],
+  [
+   24.627,
+   "explain"
+  ],
+  [
+   29.597,
+   "shock"
+  ],
+  [
+   30.774,
+   "explain"
+  ],
+  [
+   35.115,
+   "explain"
+  ],
+  [
+   38.258,
+   "explain"
+  ],
+  [
+   43.203,
+   "base"
+  ]
+ ],
+ "shots": [
+  [
+   0.0,
+   "full"
+  ],
+  [
+   0.209,
+   "mid"
+  ],
+  [
+   1.056,
+   "full"
+  ],
+  [
+   13.743,
+   "close"
+  ],
+  [
+   15.415,
+   "full"
+  ],
+  [
+   35.115,
+   "close"
+  ],
+  [
+   38.218,
+   "full"
+  ],
+  [
+   43.161,
+   "full"
+  ]
+ ],
+ "headlines": [
+  {
+   "t0": 13.743,
+   "t1": 17.337,
+   "text": "SIND NVIDIA-CHIPS\nIN CHINA GELANDET?",
+   "y": 360,
+   "color2": "red",
+   "size": 96
+  },
+  {
+   "t0": 35.115,
+   "t1": 38.168,
+   "text": "WICHTIG:\nNIEMAND ANGEKLAGT",
+   "y": 360,
+   "color2": "green",
+   "size": 116
+  },
+  {
+   "t0": 39.517,
+   "t1": 43.109,
+   "text": "HEUTE KANN'S\nBEI NVIDIA WACKELN",
+   "y": 360,
+   "color2": "red",
+   "size": 104
+  },
+  {
+   "t0": 43.263,
+   "t1": 45.3,
+   "text": "FOLG\nBÖRSENLEHRE",
+   "y": 360
+  },
+  {
+   "t0": 43.938,
+   "t1": 45.3,
+   "text": "KEINE ANLAGEBERATUNG",
+   "y": 640,
+   "size": 56,
+   "color": "lgrey"
+  }
+ ],
+ "counts": [
+  {
+   "t0": 18.646,
+   "t1": 20.943,
+   "from": 0,
+   "to": 11,
+   "dec": 0,
+   "prefix": "ca. ",
+   "sign": false,
+   "suffix": " STD.",
+   "color": "red",
+   "y": 300,
+   "size": 160,
+   "sub": "NICHT-ÖFFENTLICHE BEFRAGUNG AM DI",
+   "sub_t": 18.987,
+   "dur": 0.8,
+   "stroke": 8
+  }
+ ],
+ "cards": [
+  {
+   "t0": 3.83,
+   "t1": 13.67,
+   "y": 330,
+   "title": "Öffentliche Anhörung",
+   "tag": "DO 16:00 MEZ",
+   "sub": "US-Senat · Bankenausschuss",
+   "rows": [
+    {
+     "t": 7.239,
+     "label": "Zeuge",
+     "value": "nur Jensen Huang",
+     "size": 46
+    },
+    {
+     "t": 9.038,
+     "label": "Thema",
+     "value": "Exportkontrollen",
+     "size": 46
+    },
+    {
+     "t": 10.438,
+     "label": "US-Verbot",
+     "value": "Top-KI-Chips → China",
+     "size": 42,
+     "color": "red"
+    }
+   ],
+   "footer": "„Protecting America's AI Advantage“ · 10:00 Uhr New York"
+  },
+  {
+   "t0": 24.627,
+   "t1": 35.067,
+   "y": 330,
+   "title": "Worum es geht",
+   "tag": "LAUT BERICHTEN",
+   "sub": "Fragen der Abgeordneten",
+   "rows": [
+    {
+     "t": 21.667,
+     "label": "Chips in China?",
+     "value": "teils eingeräumt",
+     "size": 44,
+     "color": "red"
+    },
+    {
+     "t": 27.371,
+     "label": "Kontakt zu",
+     "value": "Megaspeed-Managerin",
+     "size": 40
+    },
+    {
+     "t": 29.597,
+     "label": "Vorwurf",
+     "value": "mutmaßl. Spionin",
+     "size": 44,
+     "color": "red"
+    },
+    {
+     "t": 32.628,
+     "label": "Huang",
+     "value": "keine Geheimnisse weiter",
+     "size": 38,
+     "color": "green"
+    }
+   ],
+   "footer": "Quellen: Fortune, CNBC, Yahoo Finance"
+  }
+ ],
+ "toppills": [],
+ "labels": [
+  {
+   "t0": 21.007,
+   "t1": 24.579,
+   "x": 140,
+   "y": 520,
+   "w": 800,
+   "h": 190,
+   "title": "Laut Fortune: einige Chips in China",
+   "sub": "Nvidia sagt, man wusste davon nichts",
+   "size": 40
+  }
+ ],
+ "dimlines": [],
+ "emojis": [
+  {
+   "code": "1f3db",
+   "t0": 0.384,
+   "t1": 3.769,
+   "x": 880,
+   "y": 1250,
+   "size": 130
+  },
+  {
+   "code": "1f50d",
+   "t0": 13.804,
+   "t1": 17.337,
+   "x": 860,
+   "y": 1100,
+   "size": 140
+  },
+  {
+   "code": "1f575",
+   "t0": 29.597,
+   "t1": 35.067,
+   "x": 880,
+   "y": 1250,
+   "size": 130
+  },
+  {
+   "code": "26a0",
+   "t0": 39.541,
+   "t1": 43.109,
+   "x": 880,
+   "y": 1250,
+   "size": 120
+  },
+  {
+   "code": "2b50",
+   "t0": 43.413,
+   "t1": 45.3,
+   "x": 190,
+   "y": 760,
+   "size": 130
+  },
+  {
+   "code": "1f447",
+   "t0": 43.833,
+   "t1": 45.3,
+   "x": 890,
+   "y": 760,
+   "size": 130
+  }
+ ],
+ "marks": [
+  0.304,
+  13.743,
+  35.115,
+  39.517
+ ],
+ "accents": [
+  2.639,
+  8.489,
+  17.387,
+  24.627,
+  35.115
+ ],
+ "segments": [
+  3.769,
+  8.459,
+  13.743,
+  17.387,
+  24.579,
+  35.115,
+  38.218,
+  43.161
+ ],
+ "cash": [],
+ "boom": [
+  18.646
+ ],
+ "bell": [
+  3.83
+ ],
+ "capmap": {
+  "US-Senat!": "US-SENAT",
+  "Nvidia-Chef": "NVIDIA-CHEF",
+  "Bankenausschuss": "SENAT",
+  "Exportkontrollen.": "EXPORT",
+  "KI-Chips": "KI-CHIPS",
+  "Nvidia-Chips": "CHIPS",
+  "Megaspeed": "MEGASPEED",
+  "mutmaßliche": "MUTMASSLICH",
+  "weitergegeben.": "WEITERGEGEBEN",
+  "angeklagt.": "NICHT ANGEKLAGT",
+  "heute": "HEUTE"
+ },
+ "cover": {
+  "rubrik": "SPEZIALAUSGABE",
+  "lines": [
+   [
+    "Jensen Huang",
+    "black"
+   ],
+   [
+    "muss heute",
+    "accent"
+   ],
+   [
+    "aussagen!",
+    "accent"
+   ]
+  ],
+  "pose": "shock",
+  "mouth": "closed",
+  "file": "cover_huang_heute",
+  "pen_w": 1150,
+  "pen_dx": 20
+ },
+ "music": "music_dez.mp3"
+}
