@@ -52,3 +52,33 @@ Diese Regeln gelten für jedes Video, das für den Kanal „Börsenlehre“ erst
 ## Inhalt
 - Fakten vorher recherchieren, Zwischenstände als „Zwischenstand“ kennzeichnen.
 - Bei Anthropic-Themen neutral bleiben (Claude ist von Anthropic).
+- Keine politische Symbolik (z. B. keine Länderflaggen an der Fabrik: `flagsT: [1e9,1e9,1e9]`).
+- Bei Personen-/Rechtsthemen vorsichtig formulieren („laut Berichten“, „mutmaßlich“, klar sagen, wenn niemand angeklagt ist).
+
+## Werbung / Empfehlungslinks
+- Werbevideos klar als **WERBUNG** kennzeichnen (Kopfleiste `topic: "WERBUNG"`, Cover-Rubrik `WERBUNG` = grün).
+- Offenlegen, was der Nutzer davon hat (z. B. Trade Republic: 5 % Zinsen für 2 Monate). Keine Bonusbeträge erfinden.
+- Hinweis „Investieren birgt Risiken“ + „Keine Anlageberatung“.
+
+## Caption
+- **Kurz halten** (Wunsch 30.11.): 2–4 Zeilen, dann Hashtags, dann „Keine Anlageberatung.“ + Quellen.
+
+## Ablauf & Erfahrungswerte (Stand 03.12.)
+- Nutzer will Videos **schnell**, um sie am selben Tag zu posten. Bei „Video idee“: 2–3 aktuelle Ideen recherchieren, eine empfehlen.
+- Stimme: `creative_generate_speech` → warten bis fertig → erst dann `creative_transcribe_audio` mit `connect_from` = Sprach-Node
+  (zu frühes Transkribieren hat einmal die Sprache neu generiert). Wort-Timings ÷ 1.15, Wörter in `[...]`/mit `]` am Ende entfernen,
+  dann `ffmpeg -af atempo=1.15 -ar 48000 -ac 1 voice.wav`.
+- Konfig per Python-Skript erzeugen: vorheriges `projects/<x>/compose4.json` laden und `c.update({...})`; Kopie nach `projects/<name>/`.
+- Render: `node render3d.js bg3d.mp4 <dur> 60 && python3 compose4.py comp.mp4 && python3 mix4.py comp.mp4 <name>_60fps.mp4` (~20–25 min).
+  Testframes: `node render3d.js test 0 0 <t…>` + `python3 compose4.py test <t…>`.
+- **Nie zwei Renders gleichzeitig** (gemeinsame Dateien bg3d.mp4, comp.mp4, compose4.json, voice.wav, words.json).
+- Stationen ca. 18 auseinander; vor manchen steht eine Ampel → Versatz (z. B. cmp bei 57/93) vermeidet Verdeckung.
+- 3D-Schrift kann **kein „€“, „Ö“, „−“** → EUR, Umschreibung, „-“.
+- `capmap`-Schlüssel = Worttext ohne Doppelpunkt am Ende. Counts mit `stroke: 8`; negative Werte über negatives `to`.
+- Emoji 1f4c5 (Kalender) zeigt „JUL 17“ → nicht verwenden.
+- Farben in compose4: inkl. `gold`. Musikdatei: `video-tools/v4/music_dez.mp3`.
+- ElevenLabs: Creator-Plan; Sprache ~650–970 Credits, Musik ~900. Bei leerem Kontingent Nutzer informieren.
+
+## Mac (ab 03.12.)
+- Nutzer hat ein MacBook. Remote Control aus der Cloud gibt Ordner (noch) nicht frei → lokal rendern über eine **lokale
+  Claude-Code-Sitzung** im Ordner `~/Claude`. `setup.sh` ist für Linux; auf macOS mit Homebrew (node, python, ffmpeg) + Playwright-Chromium einrichten.
